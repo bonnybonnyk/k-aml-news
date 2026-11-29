@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28T18:40:28.282664+00:00",
+  "updated_at": "2026-11-29T00:13:07.155486+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "feed": "범죄수익",
@@ -15,12 +15,12 @@
     {
       "feed": "FIU·STR",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "feed": "가상자산 AML",
       "ok": true,
-      "count": 3
+      "count": 1
     },
     {
       "feed": "지갑·해외거래소",
@@ -30,7 +30,7 @@
     {
       "feed": "트래블룰",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "feed": "보이스피싱",
@@ -85,7 +85,7 @@
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 30,
+      "count": 19,
       "window_days": 3
     },
     {
@@ -97,19 +97,19 @@
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 15,
+      "count": 14,
       "window_days": 3
     },
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 8,
+      "count": 9,
       "window_days": 3
     },
     {
       "feed": "실무:PG·가상계좌",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "window_days": 3
     },
     {
@@ -139,13 +139,13 @@
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 10,
+      "count": 7,
       "window_days": 3
     },
     {
       "feed": "실무:상품권·DEX 현금화",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "window_days": 3
     },
     {
@@ -262,7 +262,7 @@
       "feed": "금융위/FIU:RSS",
       "ok": false,
       "count": 0,
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "feed": "금융위/FIU:본문검증",
@@ -421,13 +421,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:자금세탁:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:대포통장:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -439,7 +433,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불법사금융:p1",
+      "feed": "금융감독원:자금세탁:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -457,6 +457,12 @@
       "method": "official_board"
     },
     {
+      "feed": "금융감독원:환치기:p1",
+      "ok": true,
+      "count": 0,
+      "method": "official_board"
+    },
+    {
       "feed": "금융감독원:시세조종:p1",
       "ok": true,
       "count": 10,
@@ -470,12 +476,6 @@
     },
     {
       "feed": "금융감독원:범죄수익:p1",
-      "ok": true,
-      "count": 0,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:환치기:p1",
       "ok": true,
       "count": 0,
       "method": "official_board"
@@ -498,6 +498,22 @@
   "count": 1200,
   "official_count": 31,
   "items": [
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "BNK경남은행, ‘자금세탁방지 실천의 날 행사’ 개최",
+      "source": "부산경제",
+      "source_url": "http://www.bseconomy.com",
+      "source_domain": "www.bseconomy.com",
+      "date": "Sat, 28 Nov 2026 21:48:43 GMT",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QSFNFcGZ0VTV0VTBybVdCSFVNY2xfdGVLV2tObXI5SGVvRUlmRTcyWUQtSjFjVUpEMm9sZmdJYl9LVURWelE4VmxVSlU2X05OYlBtNlVCdVpPUjFydTFZSHhIa2gyYWlFdUVraWxqOA?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "BNK경남은행, ‘자금세탁방지 실천의 날 행사’ 개최 부산경제",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "투자사기",
@@ -882,6 +898,21 @@
     },
     {
       "region": "국내",
+      "query": "자금세탁",
+      "title": "‘바이낸스서 8조 탈취’ 북 해킹조직, 본격 돈세탁 시작··· 거래 흔적 은폐 정황",
+      "source": "경향신문",
+      "source_url": "https://www.khan.co.kr",
+      "source_domain": "www.khan.co.kr",
+      "date": "Fri, 27 Nov 2026 05:58:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yem9OVHdQTFM2SklTZ09zekwxZE1UQ01yTUctblRWY1huNUtRSzlxekJYdlFCd0dxdlJDNm85dk1EMW5ZdnYwSWxRXzhScU5NdDY2ZW1fWm53UdIBX0FVX3lxTE9MWXhzR3NKS1laTVNuWlhMQlRrbndDM1U2TlU2Rmp6eWItNndZOE5UNHZNMGlTOFozNGlrNHVUaWx1VG1JanU0c3A0S0pDRE5tTW1BWmlFbVluN3FscUpv?oc=5",
+      "tags": [
+        "자금세탁"
+      ],
+      "description": "‘바이낸스서 8조 탈취’ 북 해킹조직, 본격 돈세탁 시작··· 거래 흔적 은폐 정황 경향신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
       "query": "제재·테러자금",
       "title": "“북한이 탈취한 바이낸스 가상자산 토르체인·코인조인으로 세탁 중”",
       "source": "경향신문",
@@ -894,21 +925,6 @@
         "제재·테러자금"
       ],
       "description": "“북한이 탈취한 바이낸스 가상자산 토르체인·코인조인으로 세탁 중” 경향신문",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "‘바이낸스서 8조 탈취’ 북 해킹조직, 본격 돈세탁 시작··· 거래 흔적 은폐 정황",
-      "source": "경향신문",
-      "source_url": "https://www.khan.co.kr",
-      "source_domain": "www.khan.co.kr",
-      "date": "Fri, 27 Nov 2026 05:58:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yem9OVHdQTFM2SklTZ09zekwxZE1UQ01yTUctblRWY1huNUtRSzlxekJYdlFCd0dxdlJDNm85dk1EMW5ZdnYwSWxRXzhScU5NdDY2ZW1fWm53UdIBX0FVX3lxTE9MWXhzR3NKS1laTVNuWlhMQlRrbndDM1U2TlU2Rmp6eWItNndZOE5UNHZNMGlTOFozNGlrNHVUaWx1VG1JanU0c3A0S0pDRE5tTW1BWmlFbVluN3FscUpv?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "‘바이낸스서 8조 탈취’ 북 해킹조직, 본격 돈세탁 시작··· 거래 흔적 은폐 정황 경향신문",
       "collection_method": "google_news_24h"
     },
     {
@@ -940,22 +956,6 @@
         "자금세탁"
       ],
       "description": "BNK경남은행, 자금세탁방지 결의∙호우피해 복구 ‘도지사 표창’ 뉴스프리존",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "BNK경남은행, ‘자금세탁방지 실천의 날 행사’ 개최",
-      "source": "매일일보",
-      "source_url": "https://www.m-i.kr",
-      "source_domain": "www.m-i.kr",
-      "date": "Fri, 27 Nov 2026 05:40:24 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YbkxWYk5KbWpPVjhFUVc4bEg1YVpjX1Y5ckdGOUtqRmlRS3BrMGVIcGtCeXo3ZnNjTUhGbDJuLURSYzI0TWlEOFhiYTJjSUc0a3huY3lsbjFvMkR1S0xVWVdxamY?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "BNK경남은행, ‘자금세탁방지 실천의 날 행사’ 개최 매일일보",
       "collection_method": "google_news_24h"
     },
     {
@@ -1072,6 +1072,21 @@
     },
     {
       "region": "국내",
+      "query": "보이스피싱",
+      "title": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년",
+      "source": "연합뉴스",
+      "source_url": "https://www.yna.co.kr",
+      "source_domain": "www.yna.co.kr",
+      "date": "Fri, 27 Nov 2026 04:10:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XQ0xlT2JVWm5YeUtBX2l4MFBxUUowWV9YX0w0ekttOUYwZXpzM2RPRjJyaDdBZ3F0VmVCOXFLY2xkMU9vMHZoOF93SnBOYzE0OFZKZWJqNGZ2RG_SAWBBVV95cUxOZEVRTWdDX0dxOWRoZUk0bThnRmpGRkdjeUhwRFl6QUdxdnl5NngydjA5MzdlN1BvZV9ZSWlCMGUwTU9wdUk2OHRjdDNXc3VwTF9PUXVxeHNIM0xVaVdieHU?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "대포통장 조직에 유령법인 계좌 8개 넘긴 40대 징역 1년 연합뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
       "query": "FIU·STR",
       "title": "정부, 부동산 위법 의심거래 1457건 적발…전세사기 혐의자 22명 수사의뢰",
       "source": "포커스경제",
@@ -1084,6 +1099,22 @@
         "FIU·규제"
       ],
       "description": "정부, 부동산 위법 의심거래 1457건 적발…전세사기 혐의자 22명 수사의뢰 포커스경제",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "FIU·STR",
+      "title": "전세사기 의심거래 88건 적발…혐의자 22명 경찰 수사의뢰",
+      "source": "뉴스데일리",
+      "source_url": "https://newsdaily.kr",
+      "source_domain": "newsdaily.kr",
+      "date": "Fri, 27 Nov 2026 03:12:20 GMT",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pTXNzUmRQVkZaOW1QNzk0YXo1aTFCRF9qSVFDVXBEcEJOMi13dFJiamNMWnk4VG4tLThQdXJxYVI2cDc0SUhncjNyLXhqOGRpXzdNR01nT1VwUi1WUDRCMW5XdXR0NUdkS09J?oc=5",
+      "tags": [
+        "사기",
+        "FIU·규제"
+      ],
+      "description": "전세사기 의심거래 88건 적발…혐의자 22명 경찰 수사의뢰 뉴스데일리",
       "collection_method": "google_news_24h"
     },
     {
@@ -1361,22 +1392,6 @@
         "자금세탁"
       ],
       "description": "돈세탁 대가 0.5%? 명동 지하 금융, 왜 백화점 상품권인가? 르몽드디플로마티크",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "FIU·STR",
-      "title": "전세사기 의심거래 88건 적발…혐의자 22명 경찰 수사의뢰",
-      "source": "대한민국 정책브리핑",
-      "source_url": "https://www.korea.kr",
-      "source_domain": "www.korea.kr",
-      "date": "Thu, 26 Nov 2026 20:06:20 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tNWtwYWluc2kwOG1NWjNwUU90SjFVeUpXa0Fja2hlS2p5MFJoQUNJUTg3Tzc0TnRseEpqNFpUT0lwcjlmU0pGczRKMG5XRzR3NjFqd0xieDR4SUxMMmNPdzRZcWFxemw5LTJzRQ?oc=5",
-      "tags": [
-        "사기",
-        "FIU·규제"
-      ],
-      "description": "전세사기 의심거래 88건 적발…혐의자 22명 경찰 수사의뢰 대한민국 정책브리핑",
       "collection_method": "google_news_24h"
     },
     {
@@ -1757,6 +1772,22 @@
     {
       "region": "국내",
       "query": "FIU·STR",
+      "title": "전세사기 의심거래 88건 적발…22명 경찰 수사의뢰",
+      "source": "연합뉴스TV",
+      "source_url": "https://www.yonhapnewstv.co.kr",
+      "source_domain": "www.yonhapnewstv.co.kr",
+      "date": "Thu, 26 Nov 2026 07:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrQ0xPT3A0UXdfRUdBc3g2d21KNXQ2Y0dzUFlmcHZJdS0yb05wRElWcXVlZWZnUFlNU3pwZUJSdTRPMXlyMjh2ZFJhN2VqWEUyZmkwX1VMQU1hWk1zNFlLNlN0dTkxWjA?oc=5",
+      "tags": [
+        "사기",
+        "FIU·규제"
+      ],
+      "description": "전세사기 의심거래 88건 적발…22명 경찰 수사의뢰 연합뉴스TV",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "FIU·STR",
       "title": "전세사기 의심거래 88건 적발…22명 수사의뢰",
       "source": "서울경제",
       "source_url": "https://www.sedaily.com",
@@ -1784,22 +1815,6 @@
         "FIU·규제"
       ],
       "description": "정부, 전세사기 의심거래 88건 적발…관련 혐의자 22명 수사의뢰 뉴시스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "FIU·STR",
-      "title": "전세사기 의심거래 88건 적발…22명 경찰 수사의뢰",
-      "source": "연합뉴스TV",
-      "source_url": "https://www.yonhapnewstv.co.kr",
-      "source_domain": "www.yonhapnewstv.co.kr",
-      "date": "Thu, 26 Nov 2026 07:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrQ0xPT3A0UXdfRUdBc3g2d21KNXQ2Y0dzUFlmcHZJdS0yb05wRElWcXVlZWZnUFlNU3pwZUJSdTRPMXlyMjh2ZFJhN2VqWEUyZmkwX1VMQU1hWk1zNFlLNlN0dTkxWjA?oc=5",
-      "tags": [
-        "사기",
-        "FIU·규제"
-      ],
-      "description": "전세사기 의심거래 88건 적발…22명 경찰 수사의뢰 연합뉴스TV",
       "collection_method": "google_news_24h"
     },
     {
@@ -19001,21 +19016,6 @@
         "자금세탁"
       ],
       "description": "北 해킹자금 1113번 분산 송금… 감시망 피해 자금세탁 세계일보",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "횡령·배임",
-      "title": "헌금, 순금 20돈…교회 자금 수억원 횡령 직원 2명 '실형'",
-      "source": "뉴시스",
-      "source_url": "https://mobile.newsis.com",
-      "source_domain": "mobile.newsis.com",
-      "date": "Mon, 02 Nov 2026 09:20:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaY3dkVkxIUDJoWnZlRlIxeHd1bnZndURJMWVRWkNrdXpqZGxHRzJkVTR4cWQyUlZDWnd6ZXNjc3dNSHZFQkRySFdtS2FBWDZtWHFSQ0NlWV9qdUtPdHNEa0V2X09vVVRZZVpkbG5TRnlpSndnUUVXX9IBeEFVX3lxTFBaY3dkVkxIUDJoWnZlRlIxeHd1bnZndURJMWVRWkNrdXpqZGxHRzJkVTR4cWQyUlZDWnd6ZXNjc3dNSHZFQkRySFdtS2FBWDZtWHFSQ0NlWV9qdUtPdHNEa0V2X09vVVRZZVpkbG5TRnlpSndnUUVXXw?oc=5",
-      "tags": [
-        "횡령·배임"
-      ],
-      "description": "헌금, 순금 20돈…교회 자금 수억원 횡령 직원 2명 '실형' 뉴시스",
       "collection_method": "google_news_24h"
     }
   ],
