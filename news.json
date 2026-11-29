@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-29T07:49:36.977924+00:00",
+  "updated_at": "2026-11-29T16:43:37.773269+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 2
+      "count": 4
     },
     {
       "feed": "범죄수익",
@@ -45,7 +45,7 @@
     {
       "feed": "투자사기",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "feed": "환치기·외환",
@@ -70,7 +70,7 @@
     {
       "feed": "횡령·배임",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "feed": "차명계좌",
@@ -85,19 +85,19 @@
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 29,
+      "count": 18,
       "window_days": 3
     },
     {
       "feed": "실무:정보공유·자금차단",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "window_days": 3
     },
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 14,
+      "count": 13,
       "window_days": 3
     },
     {
@@ -115,7 +115,7 @@
     {
       "feed": "실무:불법외환·관세",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "window_days": 3
     },
     {
@@ -127,19 +127,19 @@
     {
       "feed": "실무:명의도용·차단",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "window_days": 3
     },
     {
       "feed": "실무:미신고 VASP·불법영업",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "window_days": 3
     },
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 8,
+      "count": 6,
       "window_days": 3
     },
     {
@@ -415,7 +415,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불법사금융:p1",
+      "feed": "금융감독원:가상자산:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:자금세탁:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -427,19 +433,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:가상자산:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:AML:p1",
-      "ok": true,
-      "count": 4,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:자금세탁:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -451,7 +445,19 @@
       "method": "official_board"
     },
     {
+      "feed": "금융감독원:AML:p1",
+      "ok": true,
+      "count": 4,
+      "method": "official_board"
+    },
+    {
       "feed": "금융감독원:불공정거래:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:시세조종:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -464,12 +470,6 @@
     },
     {
       "feed": "금융감독원:외국환:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:시세조종:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -496,8 +496,54 @@
   "practical_backfill_version": "5.8.0",
   "practical_collection_mode": "3d_overlap_incremental",
   "count": 1200,
-  "official_count": 31,
+  "official_count": 30,
   "items": [
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "Binance 공동 CEO, 63억 달러 해킹을 AI 도입기의 과도한 권한과 연결…자금세탁은 계속",
+      "source": "Cryptonews",
+      "source_url": "https://cryptonews.com",
+      "source_domain": "cryptonews.com",
+      "date": "Sun, 29 Nov 2026 13:41:40 GMT",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oeDh2VXRkLXplSjJWbjFvMng2YUI1aS0zWTZyM1Zyc2xRM0oxWFo0cU9FdkR6SDRjTFpRRU4za0ItNkhIV3dlUTdHZ0pMNExvcnN4S3hiQzN6Nlo4WVd4UE9CR1dIdlBHdVNubHBtOGJKMXJCRHlF?oc=5",
+      "tags": [
+        "자금세탁"
+      ],
+      "description": "Binance 공동 CEO, 63억 달러 해킹을 AI 도입기의 과도한 권한과 연결…자금세탁은 계속 Cryptonews",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "횡령·배임",
+      "title": "294억원 사기 학부모 징역 21년, 2215억원 횡령 회사원 징역 35년…홀로 저지른 천문학적 경제범죄들",
+      "source": "매일신문",
+      "source_url": "https://www.imaeil.com",
+      "source_domain": "www.imaeil.com",
+      "date": "Sun, 29 Nov 2026 12:37:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04R0pBU3lkQWFZM0RUMkdoekNPQWxaRW9nU1lOX2ZWeE9JTVhOWmdVU1p6UXZyMlNtWXpQR2VQUkxRb0pUU09KNEFYRzJIRldmMGRNUjVOV3gwdWF5alFKSkh3?oc=5",
+      "tags": [
+        "사기",
+        "횡령·배임"
+      ],
+      "description": "294억원 사기 학부모 징역 21년, 2215억원 횡령 회사원 징역 35년…홀로 저지른 천문학적 경제범죄들 매일신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "호치민시의 돈세탁 조직, 103개 계좌를 통해 매일 80억 동 거래",
+      "source": "Laodong.vn",
+      "source_url": "https://ko.laodong.vn",
+      "source_domain": "ko.laodong.vn",
+      "date": "Sun, 29 Nov 2026 11:23:48 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMG5MVHBWTFJ4di16b3prSW9QVUlZNjNjakRvQzUxY2wyVHZYbkw5MVJrTGo1RE83Q3pURmIxaGxjeXB6ZjBPcGZMMEgyQXBNNFRlRDVGejdhOUp3WERoSmVaRzZLRkozYUhoUko3bVp6dU5pQ3BkdVdSX1pXcGZVTHlsVkwyZ0I0N3N2WnFqR0w4Smc4TzF6bVpIaFFlR05DRkRlMm95OUV3c2NZRmJkTUdGcw?oc=5",
+      "tags": [
+        "자금세탁"
+      ],
+      "description": "호치민시의 돈세탁 조직, 103개 계좌를 통해 매일 80억 동 거래 Laodong.vn",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "자금세탁",
@@ -512,21 +558,6 @@
         "자금세탁"
       ],
       "description": "경남은행, ‘자금세탁방지 실천의 날 행사’ 열어 비즈월드",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "Binance 공동 CEO, 63억 달러 해킹을 AI 도입기의 과도한 권한과 연결…자금세탁은 계속",
-      "source": "Cryptonews",
-      "source_url": "https://cryptonews.com",
-      "source_domain": "cryptonews.com",
-      "date": "Sun, 29 Nov 2026 01:51:37 GMT",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oeDh2VXRkLXplSjJWbjFvMng2YUI1aS0zWTZyM1Zyc2xRM0oxWFo0cU9FdkR6SDRjTFpRRU4za0ItNkhIV3dlUTdHZ0pMNExvcnN4S3hiQzN6Nlo4WVd4UE9CR1dIdlBHdVNubHBtOGJKMXJCRHlF?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "Binance 공동 CEO, 63억 달러 해킹을 AI 도입기의 과도한 권한과 연결…자금세탁은 계속 Cryptonews",
       "collection_method": "google_news_24h"
     },
     {
@@ -987,6 +1018,23 @@
         "자금세탁"
       ],
       "description": "DAXA, 가상자산사업자 대상 AML 교육…무역 자금세탁 대응 강화 뉴스1",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "DAXA, 개정 외국환거래법 시행 대비 자금세탁방지 교육",
+      "source": "뉴스후플러스",
+      "source_url": "https://www.newswhoplus.com",
+      "source_domain": "www.newswhoplus.com",
+      "date": "Fri, 27 Nov 2026 06:14:56 GMT",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSmV3OFBjZ21pOFE0ZVpxM1JwSnNaOWpyUVlTY0I4UFpTX2VVNUFzR3liSl93c0puM3h6blZSRHV3eUE4b1NqTzlOZ2Y4dm1MSFNkaXN3NmxwRFdST2w4RTR0NVRjeGJVYzdBakVn?oc=5",
+      "tags": [
+        "환치기·외환",
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "DAXA, 개정 외국환거래법 시행 대비 자금세탁방지 교육 뉴스후플러스",
       "collection_method": "google_news_24h"
     },
     {
@@ -18971,53 +19019,6 @@
       ],
       "description": "“北 탈취 바이낸스 암호화폐, 새로운 자금세탁으로 동결 어려울 수도” 뉴시스",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "자금세탁방지기구, 북한 16년째 ‘고위험 국가’ 지정",
-      "source": "VOA 한국어 홈페이지",
-      "source_url": "https://www.voakorea.com",
-      "source_domain": "www.voakorea.com",
-      "date": "Mon, 02 Nov 2026 17:22:35 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LRnJQZm1KTFpSdHZNZHpvUXRuU212ZkZlMGJhOS1wWGgyRHZxQzg4QVJBdzZzYlhzbUhmMTNJd2xiQ1lCTmZHTjVCdkxkbXZM0gFTQVVfeXFMUExxV29JSWZvTWw3Znh6c0ZwdGpnN0d3Z3dtNlR2dDNITm91NVpQRm9kMjRQQUd6NnJnUjN4N3VUQjhfUHVGWU02WG4weUZQSW43eUk?oc=5",
-      "tags": [
-        "FIU·규제",
-        "제재·테러자금",
-        "자금세탁"
-      ],
-      "description": "자금세탁방지기구, 북한 16년째 ‘고위험 국가’ 지정 VOA 한국어 홈페이지",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "보이스피싱 피해금 돌려달랬더니 또 사기⋯60대 징역형",
-      "source": "강원일보",
-      "source_url": "https://www.kwnews.co.kr",
-      "source_domain": "www.kwnews.co.kr",
-      "date": "Mon, 02 Nov 2026 15:20:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fN25zRFVyU0dNN3B5TkRSMGotMVFBc3VtUXVsd2dIaUI3TlRCOW5IYkFaOHMzdDBvSW12bXV0Q1YxQmVJWHNULXdNZ2JQOXNXaERaOHNmckdPUzQ?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "보이스피싱 피해금 돌려달랬더니 또 사기⋯60대 징역형 강원일보",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "8조원 턴 北 해커들, 자금세탁은 中 범죄조직이?…다음 표적 한국일까",
-      "source": "매일신문",
-      "source_url": "https://www.imaeil.com",
-      "source_domain": "www.imaeil.com",
-      "date": "Mon, 02 Nov 2026 14:29:53 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtZmVCQ1dUekhvN3pTQTZRMFlYR180ZTVJMUg2bzZnZlJXZm1VbGFyNmVkMl9ZMXBPalFNX2NMcWM0c25ackJIY3BLOEtpbmFhM3ZObjZzX2M4YlVoX3ZSUjhB?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "8조원 턴 北 해커들, 자금세탁은 中 범죄조직이?…다음 표적 한국일까 매일신문",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
@@ -19130,22 +19131,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "가상자산사업자에 대한 최고 수준의 보안 강화 조치를 통해 이용자의 자산과 정보를 철저히 지켜나가겠습니다",
-      "source": "금융감독원",
-      "date": "2026-11-12T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "보이스피싱",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19157,6 +19142,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
       "tags": [
         "사기"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "가상자산사업자에 대한 최고 수준의 보안 강화 조치를 통해 이용자의 자산과 정보를 철저히 지켜나가겠습니다",
+      "source": "금융감독원",
+      "date": "2026-11-12T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
@@ -19556,22 +19557,6 @@
         "사기"
       ],
       "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
-      "query": "DAXA",
-      "official_source": "DAXA",
-      "official_sources": [
-        "DAXA"
-      ],
-      "title": "DAXA, 미신고 해외 거래소 4곳 적발... 경찰 수사 의뢰",
-      "source": "DAXA",
-      "date": "2026-09-01T00:00:00+09:00",
-      "link": "https://www.kdaxa.org/support/press.php?boardid=news&mode=view&idx=88&sk=&sw=&offset=0&category=",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_daxa_board"
     }
   ]
 }
