@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T13:59:00.304574+00:00",
+  "updated_at": "2026-12-04T21:55:25.809096+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "feed": "범죄수익",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "feed": "FIU·STR",
@@ -20,7 +20,7 @@
     {
       "feed": "가상자산 AML",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "feed": "지갑·해외거래소",
@@ -35,7 +35,7 @@
     {
       "feed": "보이스피싱",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "feed": "불법사금융",
@@ -45,7 +45,7 @@
     {
       "feed": "투자사기",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "feed": "환치기·외환",
@@ -55,7 +55,7 @@
     {
       "feed": "마약자금",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "feed": "불법도박",
@@ -91,19 +91,19 @@
     {
       "feed": "실무:정보공유·자금차단",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "window_days": 3
     },
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 8,
+      "count": 6,
       "window_days": 3
     },
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 11,
+      "count": 10,
       "window_days": 3
     },
     {
@@ -133,7 +133,7 @@
     {
       "feed": "실무:미신고 VASP·불법영업",
       "ok": true,
-      "count": 6,
+      "count": 5,
       "window_days": 3
     },
     {
@@ -145,7 +145,7 @@
     {
       "feed": "실무:상품권·DEX 현금화",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "window_days": 3
     },
     {
@@ -267,7 +267,7 @@
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 27,
+      "count": 28,
       "method": "body_relevance"
     },
     {
@@ -421,13 +421,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:보이스피싱:p1",
+      "feed": "금융감독원:자금세탁:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:자금세탁:p1",
+      "feed": "금융감독원:보이스피싱:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -439,13 +439,19 @@
       "method": "official_board"
     },
     {
+      "feed": "금융감독원:가상자산:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
       "feed": "금융감독원:AML:p1",
       "ok": true,
       "count": 4,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:가상자산:p1",
+      "feed": "금융감독원:시세조종:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -463,19 +469,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:환치기:p1",
+      "feed": "금융감독원:범죄수익:p1",
       "ok": true,
       "count": 0,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:시세조종:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:범죄수익:p1",
+      "feed": "금융감독원:환치기:p1",
       "ok": true,
       "count": 0,
       "method": "official_board"
@@ -483,7 +483,7 @@
     {
       "feed": "금융감독원",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "method": "official_board"
     }
   ],
@@ -496,8 +496,38 @@
   "practical_backfill_version": "5.8.0",
   "practical_collection_mode": "3d_overlap_incremental",
   "count": 1200,
-  "official_count": 33,
+  "official_count": 32,
   "items": [
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "익명 주소, 에이프체인 공격자에 자금세탁 제안",
+      "source": "토큰포스트",
+      "source_url": "https://www.tokenpost.kr",
+      "source_domain": "www.tokenpost.kr",
+      "date": "Fri, 04 Dec 2026 20:53:10 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VMjF6X2h4N0JKTFNwYmlKRzFIWWFZSXF1SFNnb1hvaWtQbFE2cWRjVW40bTc1aWM0OF9sME0zVkxURkdaUUQ5dWk4VFBtMi1OZmFWLUNEc0VQM1HSAWBBVV95cUxPTkJKUFZWRXZ2XzY3N0pmZkVFaFFETlFLMFJaR3FDVERWdmhfQ3ZoQ1o0WF9adDlZY2gzNjl6bXJwenAtSDdYaG1vWFhxQW5XNGNQNFR5QmhmSEwzTTgxakk?oc=5",
+      "tags": [
+        "자금세탁"
+      ],
+      "description": "익명 주소, 에이프체인 공격자에 자금세탁 제안 토큰포스트",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "AI로 보이스피싱 잡는다…경찰대, 디지털 수사 학술콘퍼런스",
+      "source": "머니투데이",
+      "source_url": "https://www.mt.co.kr",
+      "source_domain": "www.mt.co.kr",
+      "date": "Fri, 04 Dec 2026 13:04:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPbmx5U2swQ1lSdkRkMjlvV0JEZm1QOUVXbFl2enVzdFRScjRidU1reFh3X1FmZTZ0Y1k5WXA2UE9zdTlmMFRvYU50MjJPbkg2elRqeWpzZDZUamZucDZNWWZhaF9qVHJaOGhz0gFwQVVfeXFMUDZUaUsyUnYwY2JYLXRwS0xtQzhGejVtdEVSTEFjY3lSeEVlNWJvY2FmYmZYaXpBdVJINFY4c1RoemYyZ2ZJbGE0N1hYZnRpa0JPOTZzVm56VzJpQTVPYzFEcmJoMHVWbzJfVDJ2djhiQw?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "AI로 보이스피싱 잡는다…경찰대, 디지털 수사 학술콘퍼런스 머니투데이",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "보이스피싱",
@@ -546,6 +576,22 @@
     },
     {
       "region": "국내",
+      "query": "보이스피싱",
+      "title": "보이스피싱 지급정지 개선 합리화 연구 보고서 발간",
+      "source": "뉴스클레임",
+      "source_url": "https://www.newsclaim.co.kr",
+      "source_domain": "www.newsclaim.co.kr",
+      "date": "Fri, 04 Dec 2026 05:34:26 GMT",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CR2pBV0VDdmVCTGdOTmtXcVUxYWFRRGQyVnpYS2pjYkgtOHZrcHBTNUE2RkhsUzR6RTJMUFdlbGE0eUE2UG5SRFJMbHhFWHhMS2dCSlRoT0dZRk94ZWNjOEZBdlpNZEZkaWpfWEpZMnjSAXRBVV95cUxQVXVPMjVCZ21paEM1VzB2V1pmbDJ1ckx4dUgza1l0UDhPeGJZNmxwM3dIQmpNSzQ2TGtZeUxHS0duZ3B4QkJqeWxleUJFdzkzcTdMZlFmbTVCc1gwcWpVUHRGdmNTSC1rYzlpSWx3QjAzemFmTg?oc=5",
+      "tags": [
+        "사기",
+        "FIU·규제"
+      ],
+      "description": "보이스피싱 지급정지 개선 합리화 연구 보고서 발간 뉴스클레임",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
       "query": "자금세탁",
       "title": "스테이블코인 자금세탁방지(AML) 규정 준수: KYC·모니터링·제재 심사 책임은 누구에게?",
       "source": "Bitcoin News",
@@ -576,21 +622,6 @@
         "환치기·외환"
       ],
       "description": "가상자산 외환 감시망 넓힌다…외국환거래법 개정안 시행 머니투데이",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "AI로 보이스피싱 잡는다…경찰대, 디지털 수사 학술콘퍼런스",
-      "source": "머니투데이",
-      "source_url": "https://www.mt.co.kr",
-      "source_domain": "www.mt.co.kr",
-      "date": "Fri, 04 Dec 2026 00:34:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPbmx5U2swQ1lSdkRkMjlvV0JEZm1QOUVXbFl2enVzdFRScjRidU1reFh3X1FmZTZ0Y1k5WXA2UE9zdTlmMFRvYU50MjJPbkg2elRqeWpzZDZUamZucDZNWWZhaF9qVHJaOGhz0gFwQVVfeXFMUDZUaUsyUnYwY2JYLXRwS0xtQzhGejVtdEVSTEFjY3lSeEVlNWJvY2FmYmZYaXpBdVJINFY4c1RoemYyZ2ZJbGE0N1hYZnRpa0JPOTZzVm56VzJpQTVPYzFEcmJoMHVWbzJfVDJ2djhiQw?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "AI로 보이스피싱 잡는다…경찰대, 디지털 수사 학술콘퍼런스 머니투데이",
       "collection_method": "google_news_24h"
     },
     {
@@ -1942,11 +1973,26 @@
       "source_url": "https://www.yna.co.kr",
       "source_domain": "www.yna.co.kr",
       "date": "Wed, 02 Dec 2026 01:00:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QR0dNUFRidUdRaGlBY28tN1ROU01kZC02SEpFcG1HMFpXdE5COWI2Y2xiQ3ZBdEJXVURvRDJaWXJSeUVfNTVuYVY5a0pKX2R0OUxqc1FJUlBhdEJudHg4MNIBYEFVX3lxTE1QR0dNUFRidUdRaGlBY28tN1ROU01kZC02SEpFcG1HMFpXdE5COWI2Y2xiQ3ZBdEJXVURvRDJaWXJSeUVfNTVuYVY5a0pKX2R0OUxqc1FJUlBhdEJudHg4MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZajVqLWk5b3hXbEZkckJ2dGVoZ056TVB1VTNpQV9HMjhRM3h1WkZyaHJMTzYtZm16cExUV3RBbEg5S242VEpISFN6cnRfY1NSeW56aVJHZkJLSU3SAWBBVV95cUxNUEdHTVBUYnVHUWhpQWNvLTdUTlNNZGQtNkhKRXBtRzBaV3ROQjliNmNsYkN2QXRCV1VEb0QyWllyUnlFXzU1bmFWOWtKSl9kdDlManNRSVJQYXRCbnR4ODA?oc=5",
       "tags": [
         "사기"
       ],
       "description": "경기 남부 보이스피싱 '뚝'…발생 45.7%·피해액 63.3% 급감 연합뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "가상자산 AML",
+      "title": "미신고 가상자산 사업자 27곳 수사의뢰…16곳은 내사 중지",
+      "source": "코인리더스",
+      "source_url": "https://www.coinreaders.com",
+      "source_domain": "www.coinreaders.com",
+      "date": "Wed, 02 Dec 2026 01:00:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB4SGZyNFNHOTRYVEtlaEZuQ2JoWkdwZ2dqUnNnZ1pMREZtQk5DaWFoOFRTQ2J6dlZiaVVXbFhMSHJmcHdIeHlyX1VR?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "미신고 가상자산 사업자 27곳 수사의뢰…16곳은 내사 중지 코인리더스",
       "collection_method": "google_news_24h"
     },
     {
@@ -2112,21 +2158,6 @@
         "가상자산"
       ],
       "description": "미신고 가상자산 사업자 27곳 수사의뢰에도…16곳이나 ‘내사 중지’ 이투데이",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "미신고 가상자산 사업자 27곳 수사의뢰…16곳은 내사 중지",
-      "source": "연합뉴스",
-      "source_url": "https://www.yna.co.kr",
-      "source_domain": "www.yna.co.kr",
-      "date": "Tue, 01 Dec 2026 21:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1malBUR1ZERVRDc083QkZnUjlRU0tPNUJXaGo2V3I0b01fU21RZS1vNGdzOFNaZlU1cVp3VEdPOGRUVEJpQTdqcXBwMENiTzlDU3dxeGxvVURMenlrLWcxYtIBYEFVX3lxTE1malBUR1ZERVRDc083QkZnUjlRU0tPNUJXaGo2V3I0b01fU21RZS1vNGdzOFNaZlU1cVp3VEdPOGRUVEJpQTdqcXBwMENiTzlDU3dxeGxvVURMenlrLWcxYg?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "미신고 가상자산 사업자 27곳 수사의뢰…16곳은 내사 중지 연합뉴스",
       "collection_method": "google_news_24h"
     },
     {
@@ -19011,37 +19042,6 @@
       ],
       "description": "밀양농협, 비대면 금융 상품 추진 3년 연속 그룹 전국 1위!및 자금세탁방지 평가에서도 우수농협 선정 KNS뉴스통신",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "투자사기",
-      "title": "중국 거점 투자리딩방 142억 가로챈 일당 검거…피해자 292명",
-      "source": "연합뉴스",
-      "source_url": "https://www.yna.co.kr",
-      "source_domain": "www.yna.co.kr",
-      "date": "Thu, 05 Nov 2026 02:29:17 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MV1kyZmlkdkNBYVdmYUNPdllZTEg2bnIxNUdaZWFGQWFsTHJQMDNJU19FbzJjcGlmUTRrb2duSUl3UFVqbnF6eDRsVHRheldsUmNzMHctc2JVSk1IeXVZd9IBYEFVX3lxTE1MV1kyZmlkdkNBYVdmYUNPdllZTEg2bnIxNUdaZWFGQWFsTHJQMDNJU19FbzJjcGlmUTRrb2duSUl3UFVqbnF6eDRsVHRheldsUmNzMHctc2JVSk1IeXVZdw?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "중국 거점 투자리딩방 142억 가로챈 일당 검거…피해자 292명 연합뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "횡령·배임",
-      "title": "법원, 김상철 한컴 회장 ’코인 비자금' 무죄·‘업무상 횡령’만 인정",
-      "source": "조선일보",
-      "source_url": "https://www.chosun.com",
-      "source_domain": "www.chosun.com",
-      "date": "Thu, 05 Nov 2026 02:17:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX1Z0RmhDVUNKanNGVFRWM2VHQ2dZeDdIRzFWeVM4eDAtbHNzdEJHd2hUZ2JIWTFMb1R1QWd4RDdoa3lIX2o5MEdtclBxVFhEUHhKN1pleWJXWWV4d3ZwLXgwaUY0Sm0xUkRuYWxXMUM5bGpuU2ZaY1Z1MkMwWTRwS0YyQ1B4dTg?oc=5",
-      "tags": [
-        "가상자산",
-        "횡령·배임"
-      ],
-      "description": "법원, 김상철 한컴 회장 ’코인 비자금' 무죄·‘업무상 횡령’만 인정 조선일보",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
@@ -19121,22 +19121,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
-      "source": "금융감독원",
-      "date": "2026-11-24T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "불법사금융",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19148,6 +19132,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249960&menuNo=200218&searchCnd=1&searchWrd=%EB%B6%88%EB%B2%95%EC%82%AC%EA%B8%88%EC%9C%B5&pageIndex=1",
       "tags": [
         "불법사금융"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
+      "source": "금융감독원",
+      "date": "2026-11-24T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
@@ -19619,22 +19619,6 @@
         "제재·테러자금"
       ],
       "collection_method": "direct_fsc_board"
-    },
-    {
-      "region": "공식자료",
-      "query": "보이스피싱",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "2026 범금융권 보이스피싱 예방 주간 개최",
-      "source": "금융감독원",
-      "date": "2026-09-06T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=226951&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
-      "tags": [
-        "사기"
-      ],
-      "collection_method": "verified_fss_board"
     }
   ]
 }
