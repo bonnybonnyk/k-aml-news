@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-08T21:59:48.601743+00:00",
+  "updated_at": "2026-12-09T06:35:52.710289+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 3
+      "count": 9
     },
     {
       "feed": "범죄수익",
       "ok": true,
-      "count": 1
+      "count": 6
     },
     {
       "feed": "FIU·STR",
       "ok": true,
-      "count": 1
+      "count": 7
     },
     {
       "feed": "가상자산 AML",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "feed": "지갑·해외거래소",
@@ -30,12 +30,12 @@
     {
       "feed": "트래블룰",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "feed": "보이스피싱",
       "ok": true,
-      "count": 7
+      "count": 17
     },
     {
       "feed": "불법사금융",
@@ -45,22 +45,23 @@
     {
       "feed": "투자사기",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "feed": "환치기·외환",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "feed": "마약자금",
       "ok": true,
-      "count": 0
+      "count": 3
     },
     {
       "feed": "불법도박",
-      "ok": true,
-      "count": 5
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "탈세",
@@ -85,19 +86,19 @@
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 6,
+      "count": 13,
       "window_days": 3
     },
     {
       "feed": "실무:정보공유·자금차단",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "window_days": 3
     },
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 5,
+      "count": 13,
       "window_days": 3
     },
     {
@@ -109,19 +110,19 @@
     {
       "feed": "실무:PG·가상계좌",
       "ok": true,
-      "count": 2,
+      "count": 4,
       "window_days": 3
     },
     {
       "feed": "실무:불법외환·관세",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "window_days": 3
     },
     {
       "feed": "실무:신종수법·취약점",
       "ok": true,
-      "count": 2,
+      "count": 3,
       "window_days": 3
     },
     {
@@ -132,20 +133,20 @@
     },
     {
       "feed": "실무:미신고 VASP·불법영업",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "window_days": 3
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 0,
+      "count": 6,
       "window_days": 3
     },
     {
       "feed": "실무:상품권·DEX 현금화",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "window_days": 3
     },
     {
@@ -180,9 +181,9 @@
     },
     {
       "feed": "실무:PG·결제대행 AML",
-      "ok": true,
-      "count": 2,
-      "window_days": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "실무:해외결제 AML",
@@ -192,15 +193,15 @@
     },
     {
       "feed": "실무:계정도용·현금화",
-      "ok": true,
-      "count": 0,
-      "window_days": 3
-    },
-    {
-      "feed": "실무:외화·상품권 우회",
       "ok": false,
       "count": 0,
       "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "feed": "실무:외화·상품권 우회",
+      "ok": true,
+      "count": 1,
+      "window_days": 3
     },
     {
       "feed": "출처집중:asiae.co.kr",
@@ -211,7 +212,7 @@
     {
       "feed": "출처집중:edaily.co.kr",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "window_days": 3
     },
     {
@@ -229,7 +230,7 @@
     {
       "feed": "출처집중:newspim.com",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "window_days": 3
     },
     {
@@ -255,7 +256,7 @@
     {
       "feed": "금융위/FIU:목록:p3",
       "ok": true,
-      "count": 9,
+      "count": 10,
       "method": "direct_official_board"
     },
     {
@@ -267,7 +268,7 @@
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 26,
+      "count": 27,
       "method": "body_relevance"
     },
     {
@@ -415,13 +416,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:가상자산:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:보이스피싱:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -433,7 +428,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불법사금융:p1",
+      "feed": "금융감독원:가상자산:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:보이스피싱:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -451,21 +452,15 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불공정거래:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
       "feed": "금융감독원:시세조종:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:환치기:p1",
+      "feed": "금융감독원:불공정거래:p1",
       "ok": true,
-      "count": 0,
+      "count": 10,
       "method": "official_board"
     },
     {
@@ -476,6 +471,12 @@
     },
     {
       "feed": "금융감독원:범죄수익:p1",
+      "ok": true,
+      "count": 0,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:환치기:p1",
       "ok": true,
       "count": 0,
       "method": "official_board"
@@ -500,18 +501,464 @@
   "items": [
     {
       "region": "국내",
+      "query": "보이스피싱",
+      "title": "사회초년생 대상으로 검사 사칭해 11억원 챙긴 보이스피싱 조직원 17명 검거",
+      "source": "아이뉴스24",
+      "source_url": "https://www.inews24.com",
+      "source_domain": "www.inews24.com",
+      "date": "Wed, 09 Dec 2026 06:14:22 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9PMzVXWmFkTkF1VkxWVld5em5WRVRaZDh2U25HOE11X25vQVdDOVN2MFpMeThLRzJFOXlzNVFXdlpLZ3dzeTh2UlBLZ08?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "사회초년생 대상으로 검사 사칭해 11억원 챙긴 보이스피싱 조직원 17명 검거 아이뉴스24",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "마약자금",
+      "title": "이종욱 관세청장 직속 ‘국경마약특별단속본부’ 신설…밀수 원천 차단",
+      "source": "이투데이",
+      "source_url": "https://www.etoday.co.kr",
+      "source_domain": "www.etoday.co.kr",
+      "date": "Wed, 09 Dec 2026 04:57:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81RkRVdEIySzdTVUxjU0ljY0h3UkxaUGhpYnB6Nk9QdnBmRVZYMjdqNnJmN2R3allCdFdLNzJlcGl5ei1zLTd6V0RtWU5qNFFTUGdHQ3pTUVVFX25hWjI0WFVaekZ3MWUyWEsxMl9SaG1mdXJy?oc=5",
+      "tags": [
+        "마약"
+      ],
+      "description": "이종욱 관세청장 직속 ‘국경마약특별단속본부’ 신설…밀수 원천 차단 이투데이",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "투자사기",
+      "title": "9억대 투자사기 조직에 계좌 빌려준 30대 징역 1년 6개월",
+      "source": "연합뉴스",
+      "source_url": "https://www.yna.co.kr",
+      "source_domain": "www.yna.co.kr",
+      "date": "Wed, 09 Dec 2026 04:46:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03NTFwbUVnVWM2eGM2MmhuYXhKRGxlUFZ2a0phTGNpczN2aWhKaENVcEV4YmpsbW5tTEx4eTFwYUVaaGptRmJJMk4yUlE3SXh0YWRpWjBrOHFxdVnSAWBBVV95cUxOZDMxTldueTRFY29lNVVNdmlrc0NsSzBJX3lqZG41RTdJclBJZDB3eWVYVnFCbjhiS2d6QkhWTHdldzh1czY2d2gxOTZQUjFpRWRyM3NrbjNJX0JQeExaWGg?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "9억대 투자사기 조직에 계좌 빌려준 30대 징역 1년 6개월 연합뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "FIU·STR",
+      "title": "[정혜수 전문위원] 제재 건수는 줄었는데 과태료는 7배, FIU 제재 공개안으로 본 AML 감독 변화",
+      "source": "핀테크투데이",
+      "source_url": "http://www.fintechtoday.co.kr",
+      "source_domain": "www.fintechtoday.co.kr",
+      "date": "Wed, 09 Dec 2026 04:43:49 GMT",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1yYVhvemFwdGlxbGZkQVdCUjRxRHlQNmhXN3dPM3hkTDZVQVhhRFUtZk9ybjZBdF9hNVlVWG1JMEgyUjA2bFo5NlJ4a1FuNTFNblMtbm9xYlYyWG1uMDV3N25NczJjcDFMdlZDRktMb9IBc0FVX3lxTE1hQlhGakd2NXhRektpSGN0WXpsTXJrZzMwOFMxejFzRFdGYjU2QWpDX1o0REpXNGZseGloN2hIdFp4aXA3WWZqSlZMOWFzX1JmM0JoSFh2WFhjeTI4UGZlOXV6Vkt5ekYxMDlxMDRCb2lUakU?oc=5",
+      "tags": [
+        "FIU·규제",
+        "제재·테러자금"
+      ],
+      "description": "[정혜수 전문위원] 제재 건수는 줄었는데 과태료는 7배, FIU 제재 공개안으로 본 AML 감독 변화 핀테크투데이",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "산림조합중앙회, 자금세탁방지 제도 이행 평가서 1위",
+      "source": "뉴시스",
+      "source_url": "https://mobile.newsis.com",
+      "source_domain": "mobile.newsis.com",
+      "date": "Wed, 09 Dec 2026 04:15:54 GMT",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsZ0RiS0Npc2tDaFh0UmxWV0NHQVVaSVBUdmdObVZQWTJTVWVHcGx6LXZwYWViaE1XdU12U0drVTVHN3pickhTQnBIZklKOTJJclhwb2E5R0JXV0tlUHVTVFpUb3ZzdV9GcFhDOFVnWU1Ydm51X1I2MtIBeEFVX3lxTFBsZ0RiS0Npc2tDaFh0UmxWV0NHQVVaSVBUdmdObVZQWTJTVWVHcGx6LXZwYWViaE1XdU12U0drVTVHN3pickhTQnBIZklKOTJJclhwb2E5R0JXV0tlUHVTVFpUb3ZzdV9GcFhDOFVnWU1Ydm51X1I2Mg?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "산림조합중앙회, 자금세탁방지 제도 이행 평가서 1위 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "범죄수익",
+      "title": "경기남부경찰, 마약 공급책 707명 검거…범죄수익 34억원 환수",
+      "source": "프레시안",
+      "source_url": "https://www.pressian.com",
+      "source_domain": "www.pressian.com",
+      "date": "Wed, 09 Dec 2026 03:14:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YcDRLRmxzYlQzWlhPV2NIM1VvWmxGYzBxQlQ4Q3d4a1NnS0JyOExuLUk5ajF1V2cwc3BSYktSNnZrLXRIWTNXb0prZWRZODZEb24taS1HSEUzaHpJVmp4ZVZBQUNFdnRLYW9v?oc=5",
+      "tags": [
+        "마약",
+        "자금세탁"
+      ],
+      "description": "경기남부경찰, 마약 공급책 707명 검거…범죄수익 34억원 환수 프레시안",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "산림조합중앙회, 하반기 ‘자금세탁방지 제도이행평가’서 1위·장애 예술인 고용 확대",
+      "source": "여성소비자신문",
+      "source_url": "https://www.wsobi.com",
+      "source_domain": "www.wsobi.com",
+      "date": "Wed, 09 Dec 2026 03:10:23 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPYzN1V01VVEE2WjhNNnVIQThEd1ZsTFBiLVE1dUVyZmZXQ2tMVzZCOXFBYXlqQVJOeVhYY05CaUpPd1YzRmxEb1dyeEpRbVRiNzlWTDBYMVhieFFySkpXLUJleDd0azg?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "산림조합중앙회, 하반기 ‘자금세탁방지 제도이행평가’서 1위·장애 예술인 고용 확대 여성소비자신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "가짜 영장·텔레그램 조사 속임수… 사회초년생 등친 11억원대 보이스피싱 조직 검거",
+      "source": "스포츠동아",
+      "source_url": "https://sports.donga.com",
+      "source_domain": "sports.donga.com",
+      "date": "Wed, 09 Dec 2026 03:00:29 GMT",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KeUU0dUdqZnFya0RFU01iTW9mXzMtVTVaOUp6bGdfN3pwNlpYY0FSeE1NOHl0RnM2ZWExbEVGcEU5dlVaZUJ0bkR4WmFlTlpDTFdyeUpoWGJCb04tWXhPMFBmZ3FGU085T0xtUWlVMGsxQQ?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "가짜 영장·텔레그램 조사 속임수… 사회초년생 등친 11억원대 보이스피싱 조직 검거 스포츠동아",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "검사 사칭 사회초년생 숙박업소 가둬 11억 가로챈 보이스피싱 조직",
+      "source": "뉴스1",
+      "source_url": "https://www.news1.kr",
+      "source_domain": "www.news1.kr",
+      "date": "Wed, 09 Dec 2026 02:22:45 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmclNUcmNvZEY0YlpNLVFiY284d0FSbkNsLU1Fa2VYakViS25SQUI4Y0F1aFphWXpKbEE5OEp4U0tib1g2bUZ0c0lCWXJlZlJDOGN6cXU0Q0Utb3VwLTF3?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "검사 사칭 사회초년생 숙박업소 가둬 11억 가로챈 보이스피싱 조직 뉴스1",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "불법도박",
+      "title": "거점 옮기며 7천억원대 불법 도박사이트 운영…28명 검거",
+      "source": "연합뉴스",
+      "source_url": "https://www.yna.co.kr",
+      "source_domain": "www.yna.co.kr",
+      "date": "Wed, 09 Dec 2026 02:19:30 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ORTRxSDlxd0xKVEl0dWd5eEJtdGloUDRfd18zS3Qzclh0VWFVOUJ3OWR4Uk1qNVNNZm8xV0RscEd4YUI2d3htaGs5bHdFTEE3QnAyRDBhZ3o1MVnSAWBBVV95cUxQbDNReWo1S1lQZWlWMEJGb3BjTGdNSVNmVDQwZ0piV21NTC0xMWQ4NjFLWGdhZ3B6bzZYZHhad0kzbUFpLS0zVmIzWS1EQ2I1cWZoZ2N2MERBa2tBZ1l1Mk4?oc=5",
+      "tags": [
+        "도박"
+      ],
+      "description": "거점 옮기며 7천억원대 불법 도박사이트 운영…28명 검거 연합뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "사회초년생 29명에게서 11억원 가로챈 보이스피싱 조직원 검거",
+      "source": "강원도민일보",
+      "source_url": "https://www.kado.net",
+      "source_domain": "www.kado.net",
+      "date": "Wed, 09 Dec 2026 02:17:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16bmh0dnREYUpvMWdOcHVCVUczd2tNcXlxS3lOZzZoUVFncUN2WkFXcVJNZm1oV0EzQ1NaS3FsN21hcXJtVVdGcTFFN1lNc0o2QzBRcC0zXzlUOTBvaFFRSm5CNWRId3c?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "사회초년생 29명에게서 11억원 가로챈 보이스피싱 조직원 검거 강원도민일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "수사기관 사칭 중국 보이스피싱 조직원 17명 검거",
+      "source": "뉴스핌",
+      "source_url": "https://www.newspim.com",
+      "source_domain": "www.newspim.com",
+      "date": "Wed, 09 Dec 2026 02:03:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83NmVpZ090R1hhN0RkRzFsZk42Y05sTXZtRDJqZldvN0NtaXZBdWZUVUpqR3hIZVd1OGRYcXhuRlRSYi13eXFHX3pYWmRSQmhXbmdURDUtM1YzVFdq?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "수사기관 사칭 중국 보이스피싱 조직원 17명 검거 뉴스핌",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "검사 사칭해 11억 뜯은 보이스피싱 일당 검거",
+      "source": "연합뉴스TV",
+      "source_url": "https://www.yonhapnewstv.co.kr",
+      "source_domain": "www.yonhapnewstv.co.kr",
+      "date": "Wed, 09 Dec 2026 02:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWdy1xWFh6dFAwUjhjbkdJaTZsOElIR1ZaaWZvdFNOTmhXMWFXU1pacm0wM0dxVnQ5bUQ0RWp5bndZRHMzYU82cDZVY2NidjdaaEl5aXBkR2xRRmNtX01MSVBSOXMxWDQ?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "검사 사칭해 11억 뜯은 보이스피싱 일당 검거 연합뉴스TV",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "‘대검찰청 검사입니다’ 사회초년생들로부터 11억 턴 보이스피싱 조직 검거",
+      "source": "국제신문",
+      "source_url": "https://www.kookje.co.kr",
+      "source_domain": "www.kookje.co.kr",
+      "date": "Wed, 09 Dec 2026 02:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOEdzSDlVVlJQNmJ5ZHQ2ZU1jVjNORG11ZkhIX1Y2SVZXQjdlQWI0RDFjS2phV1ZvcW5XeUpOdUNHYkxnSkhMOHNBRXVoZE9feFBBNG40LWtSX2NmNjVteUt2bG1YTmJNRldYaS1fV2lhLWRaMkg4c2k4clZFSzNUNHM4dVBOdmdjSzBkVTFR?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "‘대검찰청 검사입니다’ 사회초년생들로부터 11억 턴 보이스피싱 조직 검거 국제신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "2000~2002년생 ‘사회초년생’만 노렸다···경찰, 중국 거점 보이스피싱 조직원 17명 검거",
+      "source": "경향신문",
+      "source_url": "https://www.khan.co.kr",
+      "source_domain": "www.khan.co.kr",
+      "date": "Wed, 09 Dec 2026 01:56:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zZ19vaExuRkc3Mkl4NlpfLVVfTjc2Y3F4ZXVyYjUteFUxZUdVM0pQVlpmblM3VWMxdDdjcFlfSGVJYXY3cDZseExmTWtyeG9IT2xpWGNiY1B2QQ?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "2000~2002년생 ‘사회초년생’만 노렸다···경찰, 중국 거점 보이스피싱 조직원 17명 검거 경향신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "불법사금융",
+      "title": "불법사채로 6억 챙긴 일당…‘위장 계좌이체’로 추적 피해",
+      "source": "동아일보",
+      "source_url": "https://www.donga.com",
+      "source_domain": "www.donga.com",
+      "date": "Wed, 09 Dec 2026 01:49:19 GMT",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBYMV9vZlpXekE5a04yRTFZNnlkX2ktZjNVeGpUSUJXSF9DUHdMQ05DMl9jY2Y0ZS1oWllNMUVtS2EzYl8wcnhvLThTQzE4YzZDX1daUU40YXNYbEt2X2xZck9fLU9tdVg5WXdRdkNQSWx5X1ZvSGfSAWZBVV95cUxPM3pPLW5ETUVwT3pOb3ZkMG1BZ1JoSEdqSU50djl1Um01Um8wc2FZTjhDRHNwRVhmRXdxZkhNa2dqQVZXMl8yR2xZdEdkZ2EtX2lvNEVoeXRpcnlndEJoZ2REX3BZLWc?oc=5",
+      "tags": [
+        "불법사금융"
+      ],
+      "description": "불법사채로 6억 챙긴 일당…‘위장 계좌이체’로 추적 피해 동아일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "檢사칭 사회초년생 등쳤다…11억 보이스피싱 조직 적발",
+      "source": "뉴시스",
+      "source_url": "https://mobile.newsis.com",
+      "source_domain": "mobile.newsis.com",
+      "date": "Wed, 09 Dec 2026 01:35:29 GMT",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2VV94dERiM1IxUmdKeGtXV1FVLTEyOWFxb2VlQlA1Nmo1TWRMTkxvaDlxT1RVM29YWDZ2dXEwSzFueVR2VVoxTGdYS1dSS1Uxc3VmVk9wR29RRGd3a3JPMHBQNmhPZ0dVemd0c0o1bjl4WmJaUTFMeNIBeEFVX3lxTFA2VV94dERiM1IxUmdKeGtXV1FVLTEyOWFxb2VlQlA1Nmo1TWRMTkxvaDlxT1RVM29YWDZ2dXEwSzFueVR2VVoxTGdYS1dSS1Uxc3VmVk9wR29RRGd3a3JPMHBQNmhPZ0dVemd0c0o1bjl4WmJaUTFMeA?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "檢사칭 사회초년생 등쳤다…11억 보이스피싱 조직 적발 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "사회초년생들 상대 11억원 챙긴 보이스피싱 조직원 17명 검거",
+      "source": "연합뉴스",
+      "source_url": "https://www.yna.co.kr",
+      "source_domain": "www.yna.co.kr",
+      "date": "Wed, 09 Dec 2026 01:34:23 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pcmJUNzVaemdVUDlTUW5RUEVOX2RtNk9SbTNrUHdBM2NTb1BaQ1BDTjRkM1A2cHFwMVBCRHhlZXpQS25PSXdDU0FoSjNhd0V1Z0NoV09NTkFsZUdoN1hmMNIBYEFVX3lxTE9pcmJUNzVaemdVUDlTUW5RUEVOX2RtNk9SbTNrUHdBM2NTb1BaQ1BDTjRkM1A2cHFwMVBCRHhlZXpQS25PSXdDU0FoSjNhd0V1Z0NoV09NTkFsZUdoN1hmMA?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "사회초년생들 상대 11억원 챙긴 보이스피싱 조직원 17명 검거 연합뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "투자사기",
+      "title": "'9억대 투자사기' 조직에 계좌·OTP 빌려준 30대…\"실형\"",
+      "source": "뉴시스",
+      "source_url": "https://www.newsis.com",
+      "source_domain": "www.newsis.com",
+      "date": "Wed, 09 Dec 2026 01:29:16 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoQmxvQ3ZGLWV1c24wVTRFT3dqMzBYdGEyWDEwdGh4SkZKOXpoVW1rczRvOHp6VnBMTWsxcE9Xci1mWXl2aVBRSFBXdUhYY2lEd3lKanFwRy1aQnpReUpxM9IBeEFVX3lxTE9IU2JNOFVrOWV0eEtUQ3RXU29oa2s2Tkc4cjdGSXI4QW9aLXB2VXBjcXYtR1F6WVQwVEZmMTl0T0Y0V0dRbWtpT1VYR3VLZy1FZEk2ZVBMeE5RTGRjaWhaaFB1QTQtYVhBXzM2ZE1jaUFOODA4c2RwMg?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "'9억대 투자사기' 조직에 계좌·OTP 빌려준 30대…\"실형\" 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "산림조합중앙회, 2026년 하반기 자금세탁방지 제도 이행평가 1위",
+      "source": "머니투데이",
+      "source_url": "https://www.mt.co.kr",
+      "source_domain": "www.mt.co.kr",
+      "date": "Wed, 09 Dec 2026 01:26:21 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03bzRWdVdWX3VmRnJ4MTJvbVR5dllJMGY2ZXlidHByS2pleTQtSHNQeldFSHFoZEU4bkQwd2hESDlQWDZrSVl5TzR0VGlWcGx5bkpGVWVrd0d3dWFRQmthZnJsamQyT1dsTkHSAW9BVV95cUxQa0FZS3AxcDh5dkc0b2gxQk81RmNKUUoyZnV4N19QSVpXcUlYWHptZHNXaDZIMlplOFRPMy1sbVdzcm5ydVA4ZkNIREQ5WUJUVkxMMWRFRklFcXBxaDdiU1NLdHkzZ1pERnd4TUtFelE?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "산림조합중앙회, 2026년 하반기 자금세탁방지 제도 이행평가 1위 머니투데이",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "사회초년생만 노린 검사 사칭 보이스피싱…11억원 가로챈 일당 검거",
+      "source": "국민일보",
+      "source_url": "https://www.kmib.co.kr",
+      "source_domain": "www.kmib.co.kr",
+      "date": "Wed, 09 Dec 2026 01:21:28 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5kSkphbmlGMUNtczJnUllWak9fTUZHc0pYMHA5STZYYS1FSXFuM1l3WVlWcXpJYW5ESXBmVDBtOHpEODJhLWh5M1VxSUFRVV9IbjVfcWd5dmo?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "사회초년생만 노린 검사 사칭 보이스피싱…11억원 가로챈 일당 검거 국민일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "“산타가 된 보험맨들, 어르신 지갑 지킨다”… 흥국생명, 연말연시 보이스피싱 차단 총력전",
+      "source": "스마트경제",
+      "source_url": "https://www.dailysmart.co.kr",
+      "source_domain": "www.dailysmart.co.kr",
+      "date": "Wed, 09 Dec 2026 01:15:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnWDRlMWJpVExrYmpWLVJsbGdVZXhFaUp5UEVoUDFrUDlJUHpsb09WWndGUnEzV0RaNEprbFBSMVZkRXJFVXRTaVQ2U2hUcERPT2RCLUFwLVBhZjcyYUpKUlY1TDFjaEJyOENSWC0wcEQ?oc=5",
+      "tags": [
+        "가상자산",
+        "사기"
+      ],
+      "description": "“산타가 된 보험맨들, 어르신 지갑 지킨다”… 흥국생명, 연말연시 보이스피싱 차단 총력전 스마트경제",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "NH농협캐피탈, 보이스피싱 피해액 1년새 90% '뚝'…\"선제적 예방 시스템 결실\"",
+      "source": "글로벌경제신문",
+      "source_url": "https://www.getnews.co.kr",
+      "source_domain": "www.getnews.co.kr",
+      "date": "Wed, 09 Dec 2026 01:04:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45TTRkS3NPTVIwMEhCV1MwZW5wVEoxenpvQ3IyMjdlRFNBdzMxc01Ia1RWQTl3dGFQdGhPYlh3cDF4OE5CV1YyMWlobDlxcklNdEVYeG91R1hEWkJaMW9nMG9KblJyZGptbEMyNklVNETSAXBBVV95cUxOOU00ZEtzT01SMDBIQldTMGVucFRKMXp6b0NyMjI3ZURTQXczMXNNSGtUVkE5d3RhUHRoT2JYd3AxeDhOQldWMjFpaGw5cXJJTXRFWHhvdUdYRFpCWjFvZzBvSm5ScmRqbWxDMjZJVTRE?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "NH농협캐피탈, 보이스피싱 피해액 1년새 90% '뚝'…\"선제적 예방 시스템 결실\" 글로벌경제신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "범죄수익",
+      "title": "경기남부경찰, 마약사범 2236명 검거…범죄수익 34억도 환수",
+      "source": "뉴시스",
+      "source_url": "https://www.newsis.com",
+      "source_domain": "www.newsis.com",
+      "date": "Wed, 09 Dec 2026 01:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuS18zOHYzd0VZckQtZzFmaUI5YXdpTnNWbmtPQk1kVUxiR3JQczg2WWNrR3NrNEJOZDc0MDhYVXFMVjFTQ0poLTZPTkMzODJHQTJDNDdmbWxmTTVabEtWUNIBeEFVX3lxTE5rZW1rdnJJejJwQlhFODNkbFROZ0FkY1NsLUpDREJQVXhzMVZEb0xPYzI0bi1NNXo1VlVkejcwUWxzdHlNN1JoVEZMenV4R2RsdGdUUHN5NVd6VGI3WXlLU0ZzZy1rNFhlNHZwZ3hrV2hxeDRnSnh6QQ?oc=5",
+      "tags": [
+        "마약",
+        "자금세탁"
+      ],
+      "description": "경기남부경찰, 마약사범 2236명 검거…범죄수익 34억도 환수 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "산림조합중앙회, 자금세탁방지 제도이행평가 1위",
+      "source": "나무신문",
+      "source_url": "https://www.imwood.co.kr",
+      "source_domain": "www.imwood.co.kr",
+      "date": "Wed, 09 Dec 2026 00:46:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qVTFlR3pTT0w1WERsUlJZZWhOSlVFYlRWbWF6TVl5YjJ6UHlnZ3BycUo0SzZlMEpQOExkSllzcWhTMGVoUW1faVRrLWY3SXBxX1N0cng5LVBMMW9BV2dWS0xUcWZuMEFiOXc?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "산림조합중앙회, 자금세탁방지 제도이행평가 1위 나무신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "투자사기",
+      "title": "“코인 투자사기 조심하세요”…닥사, 고령층 맞춤 교육 확대",
+      "source": "전자신문",
+      "source_url": "https://www.etnews.com",
+      "source_domain": "www.etnews.com",
+      "date": "Wed, 09 Dec 2026 00:25:56 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBWMy16ZUJickthVnhvdDhjLVJpR0haeFIyQTFZNC15NTczOFpVOUtsTUVKTmVubTJPcTJ3YWZRVkF2NGtlZW5PR3hZRmVxUQ?oc=5",
+      "tags": [
+        "가상자산",
+        "사기"
+      ],
+      "description": "“코인 투자사기 조심하세요”…닥사, 고령층 맞춤 교육 확대 전자신문",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "도박자금세탁, 운영에 가담하지 않아도 처벌 가능",
+      "source": "비욘드포스트",
+      "source_url": "https://www.beyondpost.co.kr",
+      "source_domain": "www.beyondpost.co.kr",
+      "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80VTNrTFhxWkh0MjNXZUpXME1DSVRJZFRRdFdJN1NsN2FpWnMzQlVvbThrRlZWZDJkaGtEYmtNcE95ZXBKdHkxSjM0MlFoUi1ncS0wd29OS1VQQVNJaG9NMDFITzdTdDdJY2xPZ18xdlBweDg3TWdiLTNuc20?oc=5",
+      "tags": [
+        "도박",
+        "자금세탁"
+      ],
+      "description": "도박자금세탁, 운영에 가담하지 않아도 처벌 가능 비욘드포스트",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
       "query": "투자사기",
       "title": "[밴쿠버 조선일보]웨스트 쇼어 RCMP, \"비트코인 사기 조심하세요\" | 밴쿠버 뉴스",
       "source": "밴쿠버 조선일보",
       "source_url": "https://www.vanchosun.com",
       "source_domain": "www.vanchosun.com",
-      "date": "Tue, 08 Dec 2026 21:26:50 GMT",
+      "date": "Tue, 08 Dec 2026 22:17:00 GMT",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rU3hydk5KZlhaRlVtQ2k5bGxranNCR2lYYXg3dkdNRVpYRnRzc1gyX0wxQW5oVnpuSVkyNGFDUWRuM1dIUWxPa2NVSDB5STlBRmxCWHRCa01KLWQzWm5oZmFSM1JtUGU5SklUZHJ6MHA1VzFGenZabmxIT0ZqWTQ?oc=5",
       "tags": [
         "가상자산",
         "사기"
       ],
       "description": "[밴쿠버 조선일보]웨스트 쇼어 RCMP, \"비트코인 사기 조심하세요\" | 밴쿠버 뉴스 밴쿠버 조선일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "무역거래 가장 자금세탁, 금융사가 놓치지 않으려면 [화우 자금세탁방지 인사이트]",
+      "source": "매일경제",
+      "source_url": "https://www.mk.co.kr",
+      "source_domain": "www.mk.co.kr",
+      "date": "Tue, 08 Dec 2026 22:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lQzl6TGk5RTVkZmV3YlJwUUNYbHhiaEs0M3JKQW1aNF9NZnJxdllNRkNPTUNCRldLV2VTUFAwNWJJOEVpb05jaFRxUGJxOUN3TldrZQ?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "무역거래 가장 자금세탁, 금융사가 놓치지 않으려면 [화우 자금세탁방지 인사이트] 매일경제",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "오현경 보이스피싱 피해 \"미코 후배가 전화…나만 당했다\"",
+      "source": "JTBC",
+      "source_url": "https://news.jtbc.co.kr",
+      "source_domain": "news.jtbc.co.kr",
+      "date": "Tue, 08 Dec 2026 19:50:06 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OaHZyaXZ0NWZMVk1Xa0JfV2JIM2Z0cGstSW44SDJMVFo2aXZ0VExBOTE3OHBseV80eFBIaGNvWWVUdjRmMVFHMlppNXBpcUFBNWV4dA?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "오현경 보이스피싱 피해 \"미코 후배가 전화…나만 당했다\" JTBC",
       "collection_method": "google_news_24h"
     },
     {
@@ -609,7 +1056,7 @@
       "region": "국내",
       "query": "횡령·배임",
       "title": "시청 매점서 '법인카드깡'으로 1억원 횡령한 공무원 피고발",
-      "source": "이데일리",
+      "source": "m.edaily.co.kr",
       "source_url": "https://www.edaily.co.kr",
       "source_domain": "www.edaily.co.kr",
       "date": "Tue, 08 Dec 2026 08:21:10 GMT",
@@ -617,7 +1064,7 @@
       "tags": [
         "횡령·배임"
       ],
-      "description": "시청 매점서 '법인카드깡'으로 1억원 횡령한 공무원 피고발 이데일리",
+      "description": "시청 매점서 '법인카드깡'으로 1억원 횡령한 공무원 피고발 m.edaily.co.kr",
       "collection_method": "google_news_24h"
     },
     {
@@ -668,6 +1115,21 @@
     {
       "region": "국내",
       "query": "보이스피싱",
+      "title": "가짜 구속영장까지 동원해 사회초년생 등친 보이스피싱 조직 적발",
+      "source": "세계일보",
+      "source_url": "https://m.segye.com",
+      "source_domain": "m.segye.com",
+      "date": "Tue, 08 Dec 2026 07:04:38 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aSGdsbTFXWGFOU1dMWUZOMVRaUFhQQXZTQWJxUzJENThIbURjSmRab1pnTTVSd1dUSFZrMjdHMThJR0loQ2pHQVo2RHJVX0xlLWczcdIBVEFVX3lxTE1aSGdsbTFXWGFOU1dMWUZOMVRaUFhQQXZTQWJxUzJENThIbURjSmRab1pnTTVSd1dUSFZrMjdHMThJR0loQ2pHQVo2RHJVX0xlLWczcQ?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "가짜 구속영장까지 동원해 사회초년생 등친 보이스피싱 조직 적발 세계일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
       "title": "中, 라오스 합동 단속으로 보이스피싱 조직 14곳 소탕",
       "source": "뉴시스",
       "source_url": "https://www.newsis.com",
@@ -678,21 +1140,6 @@
         "사기"
       ],
       "description": "中, 라오스 합동 단속으로 보이스피싱 조직 14곳 소탕 뉴시스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "가짜 구속영장까지 동원해 사회초년생 등친 보이스피싱 조직 적발",
-      "source": "세계일보",
-      "source_url": "https://m.segye.com",
-      "source_domain": "m.segye.com",
-      "date": "Tue, 08 Dec 2026 06:25:50 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iZllxcGV0a3gtb0VKUDdEYmhHUWJtc0RIQWt0TTBrWlJRTHlyVkJRLXczMDJnZVBsSk1TSkJ5c0tya3NrV1ViaVFsYTdvNXdkVFpVM9IBVEFVX3lxTE1iZllxcGV0a3gtb0VKUDdEYmhHUWJtc0RIQWt0TTBrWlJRTHlyVkJRLXczMDJnZVBsSk1TSkJ5c0tya3NrV1ViaVFsYTdvNXdkVFpVMw?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "가짜 구속영장까지 동원해 사회초년생 등친 보이스피싱 조직 적발 세계일보",
       "collection_method": "google_news_24h"
     },
     {
@@ -723,6 +1170,23 @@
         "가상자산"
       ],
       "description": "[뉴스in뉴스] 비트코인부터 거대공장까지…모두 해킹의 먹잇감 KBS 뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "스테이블코인 자금세탁방지 은행 공조 제안 [H-EXCLUSIVE]",
+      "source": "헤럴드경제",
+      "source_url": "https://biz.heraldcorp.com",
+      "source_domain": "biz.heraldcorp.com",
+      "date": "Tue, 08 Dec 2026 02:43:21 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5sbnd3UVMxSkRUUjlUWlVYN1RKWmw0Y1BsbzZXc0ZBRi12SEtUT0toQm54UTZESWdkWnRRNHNTVy1qNC00VUUxTEF1S3BYWWpOZjVLZWp3?oc=5",
+      "tags": [
+        "가상자산",
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "스테이블코인 자금세탁방지 은행 공조 제안 [H-EXCLUSIVE] 헤럴드경제",
       "collection_method": "google_news_24h"
     },
     {
@@ -1160,7 +1624,7 @@
       "source_url": "https://www.yna.co.kr",
       "source_domain": "www.yna.co.kr",
       "date": "Mon, 07 Dec 2026 03:00:02 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FNmRyNG1RLUQ5UEIwVjY1US1FclVyZllDZGFCbEtpeTVid2xrUEVGT1ZRcUZZS0dJWDJFZkV4ejgzSFE1Q1BGTVA5cVF0ZnFUTmVvUlFTZ0FhdDhpR1pkZNIBYEFVX3lxTE1FNmRyNG1RLUQ5UEIwVjY1US1FclVyZllDZGFCbEtpeTVid2xrUEVGT1ZRcUZZS0dJWDJFZkV4ejgzSFE1Q1BGTVA5cVF0ZnFUTmVvUlFTZ0FhdDhpR1pkZA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uUGswbWdvYlFuSkFNN2ZUWkNpZDFBWWhMdEYyR0dibkNGa2F3eDlWWXlSR2VuUE1XZ1FiamU0RW5Nb1g3MEJUTHl1Z210ZmlGdGFOMmRQMGxUMWPSAWBBVV95cUxNRTZkcjRtUS1EOVBCMFY2NVEtRXJVcmZZQ2RhQmxLaXk1Yndsa1BFRk9WUXFGWUtHSVgyRWZFeHo4M0hRNUNQRk1QOXFRdGZxVE5lb1JRU2dBYXQ4aUdaZGQ?oc=5",
       "tags": [
         "사기"
       ],
@@ -16103,21 +16567,6 @@
     },
     {
       "region": "국내",
-      "query": "보이스피싱",
-      "title": "오현경 보이스피싱 피해 \"미코 후배가 전화…나만 당했다\"",
-      "source": "JTBC",
-      "source_url": "https://news.jtbc.co.kr",
-      "source_domain": "news.jtbc.co.kr",
-      "date": "Wed, 11 Nov 2026 00:24:54 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5OaHZyaXZ0NWZMVk1Xa0JfV2JIM2Z0cGstSW44SDJMVFo2aXZ0VExBOTE3OHBseV80eFBIaGNvWWVUdjRmMVFHMlppNXBpcUFBNWV4dA?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "오현경 보이스피싱 피해 \"미코 후배가 전화…나만 당했다\" JTBC",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
       "query": "범죄수익",
       "title": "北 IT노동자 위장취업 지원 미국인 기소…범죄수익 40억원 추산",
       "source": "신아일보",
@@ -18586,450 +19035,6 @@
       ],
       "description": "EU, 러시아 제재 회피 겨냥 가상자산 작업반 출범 토큰포스트",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "유럽연합, 가상자산 제재 회피 대응 태스크포스 출범",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Sat, 07 Nov 2026 23:12:49 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84dXVvZTItbVRvMldMc1RUdmFaZGUwRnhxdW5QZ0ZqYldCSFJRUG9rYUpOa0k1Q3pqaUZFekVtcnJpck44WWhfOS1Db2xNN1dwVFRYVWlqSWlVcXNNZ2fSAV5BVV95cUxPOHV1b2UyLW1UbzJXTHNUVHZhWmRlMEZ4cXVuUGdGamJXQkhSUVBva2FKTmtJNUN6amlGRXpFbXJyaXJOOFloXzktQ29sTTdXcFRUWFVpaklpVXFzTWdn?oc=5",
-      "tags": [
-        "가상자산",
-        "제재·테러자금"
-      ],
-      "description": "유럽연합, 가상자산 제재 회피 대응 태스크포스 출범 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美 재무부, ‘가상자산 거래소 MEXC’ 금융망 차단...\"北 등 제재 회피 지원 혐의\"",
-      "source": "SPN 서울평양뉴스",
-      "source_url": "https://www.spnews.co.kr",
-      "source_domain": "www.spnews.co.kr",
-      "date": "Sat, 07 Nov 2026 22:44:28 GMT",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCWnR1WlVhMzFrYnhaVTdkTFJUb0dTVEV1RHVZSjNIajE1MjF0NERBR2pONGlyR1FZZk8zUXZwYkJYa1RwQ0hnUEFvSXp3eHNOVlpJQ2VnQS1nYmxJb2F1ZVFwazR6V2JNUjBn?oc=5",
-      "tags": [
-        "가상자산",
-        "제재·테러자금"
-      ],
-      "description": "美 재무부, ‘가상자산 거래소 MEXC’ 금융망 차단...\"北 등 제재 회피 지원 혐의\" SPN 서울평양뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "코인 거래소 3곳 연달아 해킹당하자…금감원이 19일 꺼내든 카드",
-      "source": "매일신문",
-      "source_url": "https://www.imaeil.com",
-      "source_domain": "www.imaeil.com",
-      "date": "Sat, 07 Nov 2026 22:38:29 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mOE1KZVBEQzBzQ2dmejItdWdySWF2UjBqRnBRbERaQTBRMVRfaUZ2YWxzNEpreUNCVTB4WVlZamJ3ZGZKSHVoTWFxYk40cmxtaW4tQmZvQjBpM2RJZldKVXln?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "코인 거래소 3곳 연달아 해킹당하자…금감원이 19일 꺼내든 카드 매일신문",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "투자사기",
-      "title": "미국, 캄보디아 ‘코인 사기’ 프린스그룹 연계 41개 법인 자산 동결",
-      "source": "블록미디어",
-      "source_url": "https://www.blockmedia.co.kr",
-      "source_domain": "www.blockmedia.co.kr",
-      "date": "Sat, 07 Nov 2026 21:55:11 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aTW5kLTJyaHR0MGpjcFM1elJYT2tTbWdWODBnWWNRZVZjZGJBQk80Qk1KLU1RN205WThlYXZROXYtMWlaX0c4bnhDTWJMby1wbmF2WW5YeDU?oc=5",
-      "tags": [
-        "가상자산",
-        "사기"
-      ],
-      "description": "미국, 캄보디아 ‘코인 사기’ 프린스그룹 연계 41개 법인 자산 동결 블록미디어",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "가상자산업계 잇단 해킹에…금융당국, 보안 책임자 소집",
-      "source": "연합뉴스",
-      "source_url": "https://www.yna.co.kr",
-      "source_domain": "www.yna.co.kr",
-      "date": "Sat, 07 Nov 2026 20:58:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6ZWFVRDVQZFZLODlYQkFsTW94bmRxdFk4amRVZEhWZjgxdWZ3NE9UN3diRXJVTE1ORXFtM3ZQSDBHN0ZMRHlmeUxMSU5TMWJLYXA1blNCcGljMUFhMGpMNdIBYEFVX3lxTFB6ZWFVRDVQZFZLODlYQkFsTW94bmRxdFk4amRVZEhWZjgxdWZ3NE9UN3diRXJVTE1ORXFtM3ZQSDBHN0ZMRHlmeUxMSU5TMWJLYXA1blNCcGljMUFhMGpMNQ?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "가상자산업계 잇단 해킹에…금융당국, 보안 책임자 소집 연합뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美 재무부, 이란 제재 회피 도운 캐나다 가상자산 환전업체 8곳 제재",
-      "source": "블루밍비트",
-      "source_url": "https://bloomingbit.io",
-      "source_domain": "bloomingbit.io",
-      "date": "Sat, 07 Nov 2026 11:25:05 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HaXFuN3lJNmhPaWw3bHNRak1XNjEyX1poWGNQekNYTlMyanU0MU1vSVRienNzdGhCdlRLRDlPVDc5YUFUQXEzZVNnTnJvZm14?oc=5",
-      "tags": [
-        "가상자산",
-        "제재·테러자금"
-      ],
-      "description": "美 재무부, 이란 제재 회피 도운 캐나다 가상자산 환전업체 8곳 제재 블루밍비트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "동린사 주지 부자, 헌금 유용·자금세탁 혐의로 구속",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Sat, 07 Nov 2026 07:48:57 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43Z1hPYXZQRUxTQU96eFNPaVFfbDJFNUZIZ2dXWlBnU1dNWGZxT2NjRV9pSmRRR0NGVWFNQ0RjQjUwbUNMQ2JFUW1rdXBiZ290NHNxUjVleTDSAV5BVV95cUxNUzlDazZJcjNlaHg4bGloeFBkWWRkQnZVYmxYSW5CRUMxTmlVOE16RWJrZTctRFBIV2lzaVRXSU9tVmRPOXNJMk1ha3EwTFR5S2NvRTdTVUdNcGlUbGF3?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "동린사 주지 부자, 헌금 유용·자금세탁 혐의로 구속 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "환치기·외환",
-      "title": "김치프리미엄 코인 재정거래, 은행으로 해외송금해도 무등록 외국환업무가 문제되는 기준",
-      "source": "로톡",
-      "source_url": "https://www.lawtalk.co.kr",
-      "source_domain": "www.lawtalk.co.kr",
-      "date": "Sat, 07 Nov 2026 07:42:51 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oQVdTaWxwRmhYWFZZeWpMdEw2ZTctblJIQlVwOGNsNWZCVGwzWHY3enRxaFRnTnVvOTRjaWdIX0xoNl96dWw3X0ltU1lHSnc?oc=5",
-      "tags": [
-        "가상자산",
-        "환치기·외환"
-      ],
-      "description": "김치프리미엄 코인 재정거래, 은행으로 해외송금해도 무등록 외국환업무가 문제되는 기준 로톡",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "금은 700㎏ 발견…대만 동림사 주지 부자, 횡령·가상자산 세탁 혐의",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Sat, 07 Nov 2026 07:28:30 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1JajcyeXdLWDZZOTJDLWRGSUVxQmV3b3hMLXVFOXNhM2hOcE9pTWVhaXN5VThwUG5wOWpRdVFzQ3ZuaGZDS3hxUzZfUWVaZnVON1BDMnJxOFjSAV5BVV95cUxQamNDZS0ySGZXdGRnYUxaNEZYalhmM2hKRnNmUnhRSEtIamZuU0U5aGpGblhWSjNUTzBqWjV3cUVRUGluRS1VaFp4Vmk5Z3ZfTFJsQ0xTTE96VWdrX0RR?oc=5",
-      "tags": [
-        "가상자산",
-        "횡령·배임"
-      ],
-      "description": "금은 700㎏ 발견…대만 동림사 주지 부자, 횡령·가상자산 세탁 혐의 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美 재무부, 캐나다 금융업체 8곳 제재…이란 제재 회피 지원 혐의",
-      "source": "SBS Biz",
-      "source_url": "https://biz.sbs.co.kr",
-      "source_domain": "biz.sbs.co.kr",
-      "date": "Sat, 07 Nov 2026 06:05:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IY1dHdVdzMElINllzTkxLMTNoNG93b3UyRzF5bV9WQTVfMG9yUE9VMVJaSTlyY1h5bG1La3VxOVFiVzhRVnBFVk94WkpHMjQ2SDN1TWtvcErSAVhBVV95cUxPSGNXR3VXczBJSDZZc05MSzEzaDRvd291MkcxeW1fVkE1XzBvclBPVTFSWkk5cmNYeWxtS2t1cTlRYlc4UVZwRVZPeFpKRzI0NkgzdU1rb3BK?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "美 재무부, 캐나다 금융업체 8곳 제재…이란 제재 회피 지원 혐의 SBS Biz",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "미국, 캐나다 금융업체까지 제재…가상화폐 거래소 MEXC도 금융망 차단",
-      "source": "경향신문",
-      "source_url": "https://www.khan.co.kr",
-      "source_domain": "www.khan.co.kr",
-      "date": "Sat, 07 Nov 2026 04:57:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB4ejlWU2RSb19Uc0pnaVhvaXRnNFl2SWx5VlBZaTJkaTVHOG52YTVtTi1SSkgyV0RlVFdDWjg1ZWxYMDlIQWcxY1R5ZENWZHRFZkxuWmpEMEtaVDgwQmtB0gFfQVVfeXFMUHh6OVZTZFJvX1RzSmdpWG9pdGc0WXZJbHlWUFlpMmRpNUc4bnZhNW1OLVJKSDJXRGVUV0NaODVlbFgwOUhBZzFjVHlkQ1ZkdEVmTG5aakQwS1pUODBCa0E?oc=5",
-      "tags": [
-        "가상자산",
-        "제재·테러자금"
-      ],
-      "description": "미국, 캐나다 금융업체까지 제재…가상화폐 거래소 MEXC도 금융망 차단 경향신문",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "MEXC, 자금세탁방지 독립 심사 착수…운영 정상 밝혀",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Sat, 07 Nov 2026 02:01:59 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sa3I4TzByeEJjUEJxNUROZkxRMXNrQlp3cUpodG1QQWxpb045SzZhSVV3T1FBU1JqMWQwV0pVOHhnM1gtOEdOb3JHQU5rdEZBOWhadlhPRGrSAV5BVV95cUxQWFR6SjU0Yy0wY0tjTUhPQktfNnRrX3VxRGcwaVVLRE9MZG5DZ3pFa1hLUGZTVVB4cmJPZHFoT3NNNWEzNVFSTHAyejFzVmlVZ3dabTFFcnBTcnVhSFB3?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "MEXC, 자금세탁방지 독립 심사 착수…운영 정상 밝혀 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "바이낸스 해킹에 부각된 코인 동결권…발행사 권한 어디까지[도예리의 디지털자산 노트]",
-      "source": "서울경제",
-      "source_url": "https://www.sedaily.com",
-      "source_domain": "www.sedaily.com",
-      "date": "Sat, 07 Nov 2026 01:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SSnJRR0JXRXdMQ1JDc1hsamcxcm9SSFlqSElyVjVSVnU1TjQ4U1BqN2RNdHJOT1VGc01MZ25ORF94Y0dyQWFXUFhxMDdmMFhCdVHSAVNBVV95cUxPbG10NEs4dHZaYnFYaC1WallGQ2tuWjA4ZDNlSjVRSlg1dU9Xd2F2SEVCRGRQWURyb2d4SFhxTW5rcmZZektIS2syZHI5V1dzRW9HNA?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "바이낸스 해킹에 부각된 코인 동결권…발행사 권한 어디까지[도예리의 디지털자산 노트] 서울경제",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "트래블룰",
-      "title": "美 재무부, 암호화폐 '트래블룰' 강화안 철회...보고 기준 250달러 하향 백지화",
-      "source": "디지털투데이",
-      "source_url": "https://www.digitaltoday.co.kr",
-      "source_domain": "www.digitaltoday.co.kr",
-      "date": "Sat, 07 Nov 2026 00:52:07 GMT",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1aLS1BdXdVQmVrTFNMMk9pM2ZsenlyQmJkTDRLOFdlYTYtSEQtVmVKUTVaR3JoV0M3MERsNDFHeVFmQUN2elZld0c2ZDVNdWhiY0ZMbWR3NFhWeXNGNFU4cGtnSGpuT3c3VjhNOVY5c2VWTVk?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "美 재무부, 암호화폐 '트래블룰' 강화안 철회...보고 기준 250달러 하향 백지화 디지털투데이",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美, 이란 제재 회피 지원 캐나다 금융업체 8곳 제재",
-      "source": "파이낸셜뉴스",
-      "source_url": "https://www.fnnews.com",
-      "source_domain": "www.fnnews.com",
-      "date": "Sat, 07 Nov 2026 00:35:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wTENHcnVadmdtY3ZpdzJjRm5XeURCVFhjRFlLNFluWHBYdHdfU0FvNTQxdzNqR2xPQmZrNkgwYlhUczQ2X2ZCUGhrMzVtMUFUUmhGMUFrWGZzdw?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "美, 이란 제재 회피 지원 캐나다 금융업체 8곳 제재 파이낸셜뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "트래블룰",
-      "title": "미 재무부·연준, 가상자산 트래블룰·해외 송금 기준 규칙 개정안 철회",
-      "source": "이코노미블록",
-      "source_url": "https://economybloc.com",
-      "source_domain": "economybloc.com",
-      "date": "Sat, 07 Nov 2026 00:20:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92azRGTjRVRE9oUzlpRFNiTlZCOHZRbldiU0NLT2RvSDI2UXdlV3RkR0M2bWtvbnA2dDMzMzJsQ3c4Y0NBWVE3OVkwRTlBYjB6?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "미 재무부·연준, 가상자산 트래블룰·해외 송금 기준 규칙 개정안 철회 이코노미블록",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "바이낸스 해킹은 비트코인 해킹이 아니다 [김민승의 ₿피셜]",
-      "source": "한국경제",
-      "source_url": "https://www.hankyung.com",
-      "source_domain": "www.hankyung.com",
-      "date": "Sat, 07 Nov 2026 00:00:06 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1ZkltYXlaTEN2U3Z5ZzdlVUtXWlNaTWpxWjV2MjRMekV0T20zbDB0OFVmZFRSbTRsTzdlaXBHemgxRlZYZkFlT19aVDQ0TzNZVk8zU2tZd3RIZw?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "바이낸스 해킹은 비트코인 해킹이 아니다 [김민승의 ₿피셜] 한국경제",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "미 재무부, 이란 제재 회피 도운 캐나다 업체 8곳 제재 : 국제",
-      "source": "재경일보",
-      "source_url": "https://news.jkn.co.kr",
-      "source_domain": "news.jkn.co.kr",
-      "date": "Fri, 06 Nov 2026 22:58:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00emdZT2JPWjY5X3VOMWdrd05KUUtOQl84NnNCU0UxQTFraE5nM0hVeS1lbFJWbkhLdmZtck5PMDBIRWFFNmpoUHVBRQ?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "미 재무부, 이란 제재 회피 도운 캐나다 업체 8곳 제재 : 국제 재경일보",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "24시간 교대하며 2700억 돈세탁…신고 못하게 영상 촬영까지",
-      "source": "JTBC",
-      "source_url": "https://news.jtbc.co.kr",
-      "source_domain": "news.jtbc.co.kr",
-      "date": "Fri, 06 Nov 2026 22:50:15 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jUnpFekc1dkR0NjZBVnByQXhIV194Z3RLLVl2NHhJdFFUNUJFOFhLZzhNX2hOQWtDMlBVQ05qMXlmZXdSZGlySjdPamJ1WEFSbFE?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "24시간 교대하며 2700억 돈세탁…신고 못하게 영상 촬영까지 JTBC",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "미 재무부, 캐나다 금융업체 8곳 제재…“이란 제재 회피 도와”",
-      "source": "KBS 뉴스",
-      "source_url": "https://news.kbs.co.kr",
-      "source_domain": "news.kbs.co.kr",
-      "date": "Fri, 06 Nov 2026 22:17:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HZUFmQW8yWDR5X0VKVDZIUnNjN3puN00tWUhOdS1XelBtS2hGRk1jZG0zcnhxQlJ0aUplc2RSM3RxZlJpY01FYkhMd1FYS05rME9pbnBHZEdwb28?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "미 재무부, 캐나다 금융업체 8곳 제재…“이란 제재 회피 도와” KBS 뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美재무부, 캐나다 금융업체 8곳 제재…\"이란 제재 회피 도와\"",
-      "source": "연합뉴스",
-      "source_url": "https://www.yna.co.kr",
-      "source_domain": "www.yna.co.kr",
-      "date": "Fri, 06 Nov 2026 22:14:12 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hd216Mm1QZUlrVTMzLVg0OVVaU2N1ZjRLUHdfS21mZGpKZ0tEcjlWa0szcWJzbGZVN3ZQQVJPbkdOSW44MXlHaXh1UDNDQTJOVllRaDJSQlozYXPSAWBBVV95cUxPQ3BhQzVNMldBd1FBVkI0eGhJQmhkUDNkUXNDcXc3b3lmejYzSXBqQjAyRHh1MDhhLTRyRk5Hbm9qYTlpZHFta1JpQmJPaTFJMEp3eDhfU1hWYTN0SGV2UWI?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "美재무부, 캐나다 금융업체 8곳 제재…\"이란 제재 회피 도와\" 연합뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "보이스피싱 사기 전화 순서... ‘영사관 대표번호 전화→수배 확인 지시→계좌이체 요구’",
-      "source": "미주중앙일보",
-      "source_url": "https://www.koreadaily.com",
-      "source_domain": "www.koreadaily.com",
-      "date": "Fri, 06 Nov 2026 21:22:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pdlVNUV9HZVhyLUFjSl96TnVWWFJsZmwzMkJ0UHJrRVRlT3ptZG40QXZfbmRzUzZrS0ZuWHI1Q0dkMm1ESGJaaXdrUFlIQldsY2RGWTJFNGtqSG5vS1lkaDV3?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "보이스피싱 사기 전화 순서... ‘영사관 대표번호 전화→수배 확인 지시→계좌이체 요구’ 미주중앙일보",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "美 핀센, MEXC 금융시스템 접근 차단…이란·북한·러시아 제재 회피 지원 혐의",
-      "source": "블루밍비트",
-      "source_url": "https://bloomingbit.io",
-      "source_domain": "bloomingbit.io",
-      "date": "Fri, 06 Nov 2026 20:41:31 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLLTFlNVlVWHQ4WnJfc1RKNk5tOEJLa3hUcXlpQmh5QV9Fa2dCR3BTNmVodHVpZFZ5WDJSVG94LWQ2LXVqQ0kyWnlfcGlwUjJl?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "美 핀센, MEXC 금융시스템 접근 차단…이란·북한·러시아 제재 회피 지원 혐의 블루밍비트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "우리은행, 금융사기·자금세탁 동시 차단 시스템 구축",
-      "source": "더팩트",
-      "source_url": "https://m.tf.co.kr",
-      "source_domain": "m.tf.co.kr",
-      "date": "Fri, 06 Nov 2026 20:27:49 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAza0ExUHNpdUllY2FjZ3FWcGp6Vi1mbkdWTGh5Y3NpSXBHdkg5NFMwRHRBYlU5anVUaFJfeE9DU2RfZDJTMDhSU0ctaEFjQU82YkpYUjJoaXhNWUhQUW41SjFmY9IBYkFVX3lxTFBMRXFJaFBmZGY1dWFaeXJZeUVBWkY2cFdDZWhZZnE3V3VOVW5QUGplamNRcEY0QUdZOEtueG1ubTk2ZmRuMDlYcF9Cb25nb19KU0RDU2tFcGI5c1F2WVAxZFpn?oc=5",
-      "tags": [
-        "사기",
-        "자금세탁"
-      ],
-      "description": "우리은행, 금융사기·자금세탁 동시 차단 시스템 구축 더팩트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "가상자산 AML",
-      "title": "\"바이낸스 탈취금 31억달러 미세탁\"…비트코인·이더리움 이동 정지",
-      "source": "블록미디어",
-      "source_url": "https://www.blockmedia.co.kr",
-      "source_domain": "www.blockmedia.co.kr",
-      "date": "Fri, 06 Nov 2026 19:10:21 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10SzdwaEdZcEwzRUFtRnpvNDNKOVBZa2t6R3pZNUZ0RWl4WWVWS3EyWGhmcmJSS2xaU2ZYOFdGaU5WMjNNenRXXzgwazlKOXNFbjJmYV92QTQ?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "\"바이낸스 탈취금 31억달러 미세탁\"…비트코인·이더리움 이동 정지 블록미디어",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "제재·테러자금",
-      "title": "미국, 제재 회피 지원 지목된 프린스그룹 연계 45곳 제재",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Fri, 06 Nov 2026 17:52:56 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGM1RGSDhuM3p3dHJid1lFNUhzVERjMzUtWUVtX3c3REtnUEtFVG9NQjZBVFctQjE5NWg0Z3dZSmNNWG90Mk9tb1JYeVhKTFFwalVQUDBYOVfSAV5BVV95cUxPYVZRSG1TYkEzQmlUSGJIZjRoOGFiSTB4ZFZWV3FNbUlhT2dOQ2xINVFSWTVWZWlveXloNGE3UXljYUdsM3ZwdmhsOFpXMFFWRGxlTFkxcHVwSFFrUWN3?oc=5",
-      "tags": [
-        "제재·테러자금"
-      ],
-      "description": "미국, 제재 회피 지원 지목된 프린스그룹 연계 45곳 제재 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "트래블룰",
-      "title": "신고 가상자산사업자 28곳…구글 광고엔 별도 인증 필요",
-      "source": "토큰포스트",
-      "source_url": "https://www.tokenpost.kr",
-      "source_domain": "www.tokenpost.kr",
-      "date": "Fri, 06 Nov 2026 15:38:50 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3YW1rSzBGYkhKRE93QVlaMVFMMXdpWk9NV2tnYm5EUHlhalN6WGtuVWpmNEpNRjlVSlhfdmN6aEFFR1Q5Q0ZOd2s2cTloQURZeFpIaGJmT2Z3ei1qZ0NyU1dMU0RrZ9IBZkFVX3lxTFB3YW1rSzBGYkhKRE93QVlaMVFMMXdpWk9NV2tnYm5EUHlhalN6WGtuVWpmNEpNRjlVSlhfdmN6aEFFR1Q5Q0ZOd2s2cTloQURZeFpIaGJmT2Z3ei1qZ0NyU1dMU0RrZw?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "신고 가상자산사업자 28곳…구글 광고엔 별도 인증 필요 토큰포스트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "트래블룰",
-      "title": "\"美 재무부·연준, 가상자산 트래블룰 기준 250달러 인하안 철회…3000달러 유지\"",
-      "source": "블루밍비트",
-      "source_url": "https://bloomingbit.io",
-      "source_domain": "bloomingbit.io",
-      "date": "Fri, 06 Nov 2026 14:24:06 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5Fb2RCUGtEY0xUR0FnWEU3cHBnREdPQkNhX3AzMUZjQVRBMnpCczJSMU4tZXRRZkw3VDZsbUFzcG9GYjVRNkNkUUFUTnB4SXJ3?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "\"美 재무부·연준, 가상자산 트래블룰 기준 250달러 인하안 철회…3000달러 유지\" 블루밍비트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "마약자금",
-      "title": "계좌에 200만 불 찍히자 캐나다 국적 마약조직 간부 석방",
-      "source": "캐나다 한국일보",
-      "source_url": "https://www.koreatimes.net",
-      "source_domain": "www.koreatimes.net",
-      "date": "Fri, 06 Nov 2026 12:32:03 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wN1dJQkJtY1hQaWQxa1kxbzFmQjZkRDBxb2h3a3VNYnBRdHBpWC1kVlZpLTcxVmlaa0Q5S2pURnlDXzItZjFIZjFXTzlhTlVqSC1F?oc=5",
-      "tags": [
-        "마약"
-      ],
-      "description": "계좌에 200만 불 찍히자 캐나다 국적 마약조직 간부 석방 캐나다 한국일보",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
@@ -19043,7 +19048,7 @@
       "title": "가상자산시장 시세조종 혐의자 수사기관 통보",
       "source": "금융위원회",
       "date": "2026-12-02T00:00:00+09:00",
-      "link": "https://www.fsc.go.kr/no010101/88297?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "link": "https://www.fsc.go.kr/no010101/88297?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
       "tags": [
         "가상자산",
         "사기",
@@ -19213,22 +19218,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "가상자산사업자에 대한 최고 수준의 보안 강화 조치를 통해 이용자의 자산과 정보를 철저히 지켜나가겠습니다",
-      "source": "금융감독원",
-      "date": "2026-11-12T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "보이스피싱",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19240,6 +19229,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
       "tags": [
         "사기"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "가상자산사업자에 대한 최고 수준의 보안 강화 조치를 통해 이용자의 자산과 정보를 철저히 지켜나가겠습니다",
+      "source": "금융감독원",
+      "date": "2026-11-12T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
