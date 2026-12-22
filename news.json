@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T15:12:52.886449+00:00",
+  "updated_at": "2026-12-22T20:57:15.442768+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "feed": "범죄수익",
       "ok": true,
-      "count": 13
+      "count": 14
     },
     {
       "feed": "FIU·STR",
@@ -25,7 +25,7 @@
     {
       "feed": "지갑·해외거래소",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "feed": "트래블룰",
@@ -35,22 +35,22 @@
     {
       "feed": "보이스피싱",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "feed": "불법사금융",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "feed": "투자사기",
       "ok": true,
-      "count": 8
+      "count": 9
     },
     {
       "feed": "환치기·외환",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "feed": "마약자금",
@@ -80,12 +80,12 @@
     {
       "feed": "제재·테러자금",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "window_days": 3
     },
     {
@@ -109,13 +109,13 @@
     {
       "feed": "실무:PG·가상계좌",
       "ok": true,
-      "count": 10,
+      "count": 9,
       "window_days": 3
     },
     {
       "feed": "실무:불법외환·관세",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "window_days": 3
     },
     {
@@ -132,14 +132,14 @@
     },
     {
       "feed": "실무:미신고 VASP·불법영업",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1,
+      "window_days": 3
     },
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "window_days": 3
     },
     {
@@ -150,9 +150,9 @@
     },
     {
       "feed": "실무:외화계좌·피싱 우회",
-      "ok": false,
+      "ok": true,
       "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "window_days": 3
     },
     {
       "feed": "실무:회귀검증·미신고거래소",
@@ -262,12 +262,12 @@
       "feed": "금융위/FIU:RSS",
       "ok": false,
       "count": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 503: Service Unavailable"
     },
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 25,
+      "count": 24,
       "method": "body_relevance"
     },
     {
@@ -415,19 +415,25 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:대포통장:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:불법사금융:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
       "feed": "금융감독원:보이스피싱:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:가상자산:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:자금세탁:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -439,13 +445,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:가상자산:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:자금세탁:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -463,12 +463,6 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:환치기:p1",
-      "ok": true,
-      "count": 0,
-      "method": "official_board"
-    },
-    {
       "feed": "금융감독원:외국환:p1",
       "ok": true,
       "count": 10,
@@ -476,6 +470,12 @@
     },
     {
       "feed": "금융감독원:범죄수익:p1",
+      "ok": true,
+      "count": 0,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:환치기:p1",
       "ok": true,
       "count": 0,
       "method": "official_board"
@@ -498,6 +498,39 @@
   "count": 1200,
   "official_count": 28,
   "items": [
+    {
+      "region": "국내",
+      "query": "범죄수익",
+      "title": "코인 사기 피해금 회수와 범죄수익 몰수·추징",
+      "source": "로톡",
+      "source_url": "https://www.lawtalk.co.kr",
+      "source_domain": "www.lawtalk.co.kr",
+      "date": "Tue, 22 Dec 2026 18:20:50 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqYS1zb0xHNzdVZWhoMVBXTHhJX0FHTGwxaFZaZ1UtWHQta1RrbkhwVUxNbGtac1pVMWt3cUQzNjAwMUoybDViMzNMcERsR1k?oc=5",
+      "tags": [
+        "가상자산",
+        "사기",
+        "자금세탁"
+      ],
+      "description": "코인 사기 피해금 회수와 범죄수익 몰수·추징 로톡",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요",
+      "source": "로톡",
+      "source_url": "https://www.lawtalk.co.kr",
+      "source_domain": "www.lawtalk.co.kr",
+      "date": "Tue, 22 Dec 2026 14:33:31 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMnAxNnBucFJER2FfOTFJZGpTUXBpM3oxZDMxb1ppVXZSQnVabkUtWmNpYU5iLXlVeW9wYTRLMEJmTGVDeUN6aXZFb0dGU3M?oc=5",
+      "tags": [
+        "사기",
+        "환치기·외환"
+      ],
+      "description": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요 로톡",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "자금세탁",
@@ -612,10 +645,10 @@
       "query": "불법도박",
       "title": "필리핀 거점 1조 9000억 원대 도박사이트 운영 조직 적발… 63명 검거",
       "source": "부산일보",
-      "source_url": "https://mobile.busan.com",
-      "source_domain": "mobile.busan.com",
+      "source_url": "https://www.busan.com",
+      "source_domain": "www.busan.com",
       "date": "Tue, 22 Dec 2026 06:50:15 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CYkw0NFU0U3dpbXhjcWhPbGVKbmpQSWFUb18tSENCenAzeF9iR2hhR0lvRmJhVUNJMFJFU3JUQXE5cE9XempDY243ZlItZXpxbzVOb09GeW9CcXNLYlo3LVJVRnNRYjFoQ0p0NHV5UTl1U0FmbkZZVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xNVFQSHViRW1SRG4wRExoTkNicmpCMXdkUDlUdFJrUHhMMXZ4a0JHZ2NLT09lWWRNSkYxSng5cXBaNEVQdzlEVGdraUJVcF92ZnNmWThKUjBwNnQybjJVMkh3eFUzbkpvbDdnTjVKWmRrdmVh?oc=5",
       "tags": [
         "도박"
       ],
@@ -1026,21 +1059,6 @@
     {
       "region": "국내",
       "query": "불법도박",
-      "title": "1.9조 규모 불법 도박사이트 조직 검거…63명 중 37명 구속",
-      "source": "뉴스핌",
-      "source_url": "https://www.newspim.com",
-      "source_domain": "www.newspim.com",
-      "date": "Tue, 22 Dec 2026 02:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZWXhxSHZidy1JOGZha0UwZUw0enFrREtkQzdrUWhWeTRmYUZXUi1QWU5NeXByUnZXZTFfOEhOYkNWQkpPNEItTmtrdzdGMVVXeDJPdkI4RV9TWW8y?oc=5",
-      "tags": [
-        "도박"
-      ],
-      "description": "1.9조 규모 불법 도박사이트 조직 검거…63명 중 37명 구속 뉴스핌",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "불법도박",
       "title": "필리핀 거점 판돈 1조9000억 도박사이트 운영 일당 63명 검거",
       "source": "뉴시스",
       "source_url": "https://www.newsis.com",
@@ -1051,6 +1069,21 @@
         "도박"
       ],
       "description": "필리핀 거점 판돈 1조9000억 도박사이트 운영 일당 63명 검거 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "불법도박",
+      "title": "1.9조 규모 불법 도박사이트 조직 검거…63명 중 37명 구속",
+      "source": "뉴스핌",
+      "source_url": "https://www.newspim.com",
+      "source_domain": "www.newspim.com",
+      "date": "Tue, 22 Dec 2026 02:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZWXhxSHZidy1JOGZha0UwZUw0enFrREtkQzdrUWhWeTRmYUZXUi1QWU5NeXByUnZXZTFfOEhOYkNWQkpPNEItTmtrdzdGMVVXeDJPdkI4RV9TWW8y?oc=5",
+      "tags": [
+        "도박"
+      ],
+      "description": "1.9조 규모 불법 도박사이트 조직 검거…63명 중 37명 구속 뉴스핌",
       "collection_method": "google_news_24h"
     },
     {
@@ -2030,23 +2063,6 @@
     },
     {
       "region": "국내",
-      "query": "범죄수익",
-      "title": "코인 사기 피해금 회수와 범죄수익 몰수·추징",
-      "source": "로톡",
-      "source_url": "https://www.lawtalk.co.kr",
-      "source_domain": "www.lawtalk.co.kr",
-      "date": "Mon, 21 Dec 2026 01:44:25 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqYS1zb0xHNzdVZWhoMVBXTHhJX0FHTGwxaFZaZ1UtWHQta1RrbkhwVUxNbGtac1pVMWt3cUQzNjAwMUoybDViMzNMcERsR1k?oc=5",
-      "tags": [
-        "가상자산",
-        "사기",
-        "자금세탁"
-      ],
-      "description": "코인 사기 피해금 회수와 범죄수익 몰수·추징 로톡",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
       "query": "보이스피싱",
       "title": "필리핀 범죄조직에 대포통장 판매·유통한 일당 검거",
       "source": "연합뉴스",
@@ -2474,22 +2490,6 @@
         "자금세탁"
       ],
       "description": "\"코인 알바인 줄 알았어요\"…들통난 100억대 보이스피싱 자금세탁 조직 머니투데이",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요",
-      "source": "로톡",
-      "source_url": "https://www.lawtalk.co.kr",
-      "source_domain": "www.lawtalk.co.kr",
-      "date": "Sat, 19 Dec 2026 11:13:18 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAwMnAxNnBucFJER2FfOTFJZGpTUXBpM3oxZDMxb1ppVXZSQnVabkUtWmNpYU5iLXlVeW9wYTRLMEJmTGVDeUN6aXZFb0dGU3M?oc=5",
-      "tags": [
-        "사기",
-        "환치기·외환"
-      ],
-      "description": "보이스피싱 돈을 해외로 환치기해 주면 무슨 죄인가요 로톡",
       "collection_method": "google_news_24h"
     },
     {
@@ -19216,22 +19216,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
-      "source": "금융감독원",
-      "date": "2026-11-24T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "불법사금융",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19243,6 +19227,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249960&menuNo=200218&searchCnd=1&searchWrd=%EB%B6%88%EB%B2%95%EC%82%AC%EA%B8%88%EC%9C%B5&pageIndex=1",
       "tags": [
         "불법사금융"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
+      "source": "금융감독원",
+      "date": "2026-11-24T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
