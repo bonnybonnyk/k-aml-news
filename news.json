@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T21:04:18.283812+00:00",
+  "updated_at": "2026-12-24T01:40:06.345830+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 32
+      "count": 30
     },
     {
       "feed": "범죄수익",
@@ -15,7 +15,7 @@
     {
       "feed": "FIU·STR",
       "ok": true,
-      "count": 31
+      "count": 32
     },
     {
       "feed": "가상자산 AML",
@@ -25,7 +25,7 @@
     {
       "feed": "지갑·해외거래소",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "feed": "트래블룰",
@@ -35,7 +35,7 @@
     {
       "feed": "보이스피싱",
       "ok": true,
-      "count": 5
+      "count": 8
     },
     {
       "feed": "불법사금융",
@@ -50,7 +50,7 @@
     {
       "feed": "환치기·외환",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "feed": "마약자금",
@@ -80,54 +80,54 @@
     {
       "feed": "제재·테러자금",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 26,
+      "count": 25,
       "window_days": 3
     },
     {
       "feed": "실무:정보공유·자금차단",
       "ok": true,
-      "count": 18,
+      "count": 21,
       "window_days": 3
     },
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 37,
+      "count": 36,
       "window_days": 3
     },
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 31,
+      "count": 30,
       "window_days": 3
     },
     {
       "feed": "실무:PG·가상계좌",
       "ok": true,
-      "count": 9,
+      "count": 5,
       "window_days": 3
     },
     {
       "feed": "실무:불법외환·관세",
       "ok": true,
-      "count": 5,
+      "count": 6,
       "window_days": 3
     },
     {
       "feed": "실무:신종수법·취약점",
       "ok": true,
-      "count": 12,
+      "count": 11,
       "window_days": 3
     },
     {
       "feed": "실무:명의도용·차단",
       "ok": true,
-      "count": 1,
+      "count": 2,
       "window_days": 3
     },
     {
@@ -139,13 +139,13 @@
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 18,
+      "count": 19,
       "window_days": 3
     },
     {
       "feed": "실무:상품권·DEX 현금화",
       "ok": true,
-      "count": 4,
+      "count": 5,
       "window_days": 3
     },
     {
@@ -199,7 +199,7 @@
     {
       "feed": "실무:외화·상품권 우회",
       "ok": true,
-      "count": 3,
+      "count": 4,
       "window_days": 3
     },
     {
@@ -229,58 +229,40 @@
     {
       "feed": "출처집중:newspim.com",
       "ok": true,
-      "count": 9,
+      "count": 8,
       "window_days": 3
     },
     {
       "feed": "출처집중:raonnews.com",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "window_days": 3
     }
   ],
   "official_status": [
     {
       "feed": "금융위/FIU:목록:p1",
-      "ok": true,
-      "count": 9,
-      "method": "direct_official_board"
-    },
-    {
-      "feed": "금융위/FIU:목록:p2",
-      "ok": true,
-      "count": 10,
-      "method": "direct_official_board"
-    },
-    {
-      "feed": "금융위/FIU:목록:p3",
-      "ok": true,
-      "count": 10,
-      "method": "direct_official_board"
+      "ok": false,
+      "count": 0,
+      "error": "<urlopen error timed out>"
     },
     {
       "feed": "금융위/FIU:RSS",
       "ok": false,
       "count": 0,
-      "error": "HTTP Error 503: Service Unavailable"
+      "error": "<urlopen error timed out>"
     },
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 25,
+      "count": 0,
       "method": "body_relevance"
     },
     {
       "feed": "FIU:목록:p1",
-      "ok": true,
+      "ok": false,
       "count": 0,
-      "method": "official_board"
-    },
-    {
-      "feed": "FIU:목록:p2",
-      "ok": true,
-      "count": 0,
-      "method": "official_board"
+      "error": "<urlopen error timed out>"
     },
     {
       "feed": "FIU:fallback",
@@ -421,7 +403,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:자금세탁:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -433,7 +415,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불법사금융:p1",
+      "feed": "금융감독원:자금세탁:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -442,12 +430,6 @@
       "feed": "금융감독원:AML:p1",
       "ok": true,
       "count": 4,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:대포통장:p1",
-      "ok": true,
-      "count": 10,
       "method": "official_board"
     },
     {
@@ -498,6 +480,113 @@
   "count": 1200,
   "official_count": 29,
   "items": [
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "\"대포통장에 자금세탁까지\"…15억 챙긴 범죄조직 일망타진",
+      "source": "뉴시스",
+      "source_url": "https://www.newsis.com",
+      "source_domain": "www.newsis.com",
+      "date": "Thu, 24 Dec 2026 01:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjYVlzY2lncXk3bldVc0d1TnkyZ3l6TlJqajdXQVVUNkpJeWtxUE1pZnZDSlVBNUhYbTFialRSU2VRU2ttOVdLaDZlTW1sU0luSGRmZWpxZ2E4WEt6eHZsUdIBeEFVX3lxTE9KZ3lqTGJtaVZRNGVFT2JGZFlKaHlsYllVaUwtbDQ4Z3JwZDRHMmJaUWx1N2Jhak1ndTNsWXpFRjZGVWppR0t1Wnl4WHFDVGhTMzJWWDVnVTZNSmtKcG9fbHltZkg2RlBjRWk3Z2dtc3E0NjR2RkFrYg?oc=5",
+      "tags": [
+        "사기",
+        "자금세탁"
+      ],
+      "description": "\"대포통장에 자금세탁까지\"…15억 챙긴 범죄조직 일망타진 뉴시스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "트래블룰",
+      "title": "프랑스, 암호화폐 신고 누락자 가산세 감면…2027년 한시 시행",
+      "source": "디지털투데이",
+      "source_url": "https://www.digitaltoday.co.kr",
+      "source_domain": "www.digitaltoday.co.kr",
+      "date": "Thu, 24 Dec 2026 00:55:18 GMT",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IQkZ5X1hidVJQLTZ6RkxRb2pIV0NKdllpVVpwS1pzMjV2VzdlWm9FRTR4OF9aRkpDRlBybWJ2aHluX24xWTlrTXFpcUoxRzZGYW02NVRxSy1LZUZkdEdxdXRvcVh1MElPTFhWaGZYZTluMWs?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "프랑스, 암호화폐 신고 누락자 가산세 감면…2027년 한시 시행 디지털투데이",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "새마을금고, 15분마다 악성앱 탐지…보이스피싱 차단망 확대",
+      "source": "www.ppss.kr",
+      "source_url": "https://www.ppss.kr",
+      "source_domain": "www.ppss.kr",
+      "date": "Thu, 24 Dec 2026 00:29:23 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1hdkVVdUJWUjlqT05tMWNZNENqMDVTOHlTUDVQNTVyNjAxdlVLeWRCY0dSSVdpRnZCTW1BMHozdGFkcEdvMnV3WXZHOHNMNzZhMzc0cHdUTHdRanZzelBtRmdoZEo?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "새마을금고, 15분마다 악성앱 탐지…보이스피싱 차단망 확대 www.ppss.kr",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "FIU·STR",
+      "title": "사업자카드 현금화 상품권 구매로 할부까지 가능했던 사이트 추천, 2026년 급한 운영 자금 창구로 떠오른 ‘굿딜핀’",
+      "source": "얼리어답터뉴스",
+      "source_url": "https://www.eanews.kr",
+      "source_domain": "www.eanews.kr",
+      "date": "Thu, 24 Dec 2026 00:00:59 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrRkZzM3M1eG9Cckcza2JuVGlZUnRENUNnMFQxdHJPZHVaOHBXWTZvcm4zaHg4TWY5NnZubVVROHpKVU1OaXFsQXVR?oc=5",
+      "tags": [
+        "AML"
+      ],
+      "description": "사업자카드 현금화 상품권 구매로 할부까지 가능했던 사이트 추천, 2026년 급한 운영 자금 창구로 떠오른 ‘굿딜핀’ 얼리어답터뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "AI 에이전트 결제, 자금세탁방지 기준도 새로 짜야 한다 [타이거리서치 프리즘]",
+      "source": "한국경제",
+      "source_url": "https://www.hankyung.com",
+      "source_domain": "www.hankyung.com",
+      "date": "Thu, 24 Dec 2026 00:00:01 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UG5HZlhFQnZJNFVSelJiRkFiNnExUDkwTXdnTHVBaE1FOVNfbjNwWG5DWVdOWkI1QXJLOUZWMWZFYkd2SW5WTjU1dmI5aGVaS292U0l0cXBsQQ?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "AI 에이전트 결제, 자금세탁방지 기준도 새로 짜야 한다 [타이거리서치 프리즘] 한국경제",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "가상자산 AML",
+      "title": "람다256, 경찰대학서 AI 기반 가상자산 범죄자금 추적 방안 발표",
+      "source": "이투데이",
+      "source_url": "https://www.etoday.co.kr",
+      "source_domain": "www.etoday.co.kr",
+      "date": "Wed, 23 Dec 2026 23:39:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RZzRXVGFUeDRVQVlIYzBGYk1OOHVQdF9NczE3ME9sYi1TMV9UdVBxTGN0bEZERHlTZWhadWY4QkFCSjhpVkRvTzQ4MkkwY2Q5dUdoYQ?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "람다256, 경찰대학서 AI 기반 가상자산 범죄자금 추적 방안 발표 이투데이",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "보이스피싱 명의도용 대출, 은행 본인확인에 따라 유효한 기준",
+      "source": "로톡",
+      "source_url": "https://www.lawtalk.co.kr",
+      "source_domain": "www.lawtalk.co.kr",
+      "date": "Wed, 23 Dec 2026 22:33:57 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4SnFiLWdiTGhkUnlyM3VXQWh1Y2pUT1VTRXIwTTFLZS1NdDJPZ0gyNGhwdUNDWndjT0VqV3l5bWtoUXV3aHhtWnRTU2hQejA?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "보이스피싱 명의도용 대출, 은행 본인확인에 따라 유효한 기준 로톡",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "가상자산 AML",
@@ -833,22 +922,6 @@
     },
     {
       "region": "국내",
-      "query": "FIU·STR",
-      "title": "FIU \"디지털자산법 맞춰 특금법 전면 개정…가상자산사업자 규율도 손질\"",
-      "source": "아시아경제",
-      "source_url": "https://www.asiae.co.kr",
-      "source_domain": "www.asiae.co.kr",
-      "date": "Wed, 23 Dec 2026 07:39:09 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54QThRcFhEVUxXeGVvM0hnX3otZFVZX2JuN0dTeGZQVGNQMGpqalNpVE9fbHB4aXk4ZjVZWVNBLUpjaWFTWUR1dWpaOUVVakxqZmdnb3JjdGxrZFJKSGNrZw?oc=5",
-      "tags": [
-        "가상자산",
-        "FIU·규제"
-      ],
-      "description": "FIU \"디지털자산법 맞춰 특금법 전면 개정…가상자산사업자 규율도 손질\" 아시아경제",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
       "query": "범죄수익",
       "title": "해외 범죄조직 무더기 송환…끝나지 않은 범죄수익 추적",
       "source": "https://www.seoulilbo.co.kr/",
@@ -875,6 +948,22 @@
         "가상자산"
       ],
       "description": "해외 거래소 해킹에 입출금 막히자…칠리즈, 업비트서 27% 급등[특징코인] 뉴스1",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "FIU·STR",
+      "title": "FIU \"디지털자산법 맞춰 특금법 전면 개정…가상자산사업자 규율도 손질\"",
+      "source": "아시아경제",
+      "source_url": "https://www.asiae.co.kr",
+      "source_domain": "www.asiae.co.kr",
+      "date": "Wed, 23 Dec 2026 07:09:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbmF0S2pHNTRSRWJmN0dDMG1pYUIwbUNvQUZPVEZZMVlpX1BhT3NUR0x6RVdtb0NCaC03YTZ3MXl5WWQ4MW55N0hveFFndWNQNzlHbERyZDlERXdIUm43eVAyUE4tLTNtak9aSlBLV3duUk1ydG5Fb0JKeDU0M1JOSWdR?oc=5",
+      "tags": [
+        "가상자산",
+        "FIU·규제"
+      ],
+      "description": "FIU \"디지털자산법 맞춰 특금법 전면 개정…가상자산사업자 규율도 손질\" 아시아경제",
       "collection_method": "google_news_24h"
     },
     {
@@ -1056,22 +1145,6 @@
     {
       "region": "국내",
       "query": "자금세탁",
-      "title": "FIU, 자금세탁방지 국제기준 대응…민생범죄 계좌동결 확대",
-      "source": "뉴시스",
-      "source_url": "https://mobile.newsis.com",
-      "source_domain": "mobile.newsis.com",
-      "date": "Wed, 23 Dec 2026 06:00:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XYS16NnNqaFg0NEdhaVUzRlpscVRabWkzUTc2cFNacFRaNHdQOVdNNHcwYV93UnBGZGY3clVSeWFtanBKMWdpUWVJdzNxSkFOc2tkQmRWUGk0d1FJMGtSUjVSQmxiLUl1YWpqLWNlSi1JTE1vTzVTZdIBeEFVX3lxTE1XYS16NnNqaFg0NEdhaVUzRlpscVRabWkzUTc2cFNacFRaNHdQOVdNNHcwYV93UnBGZGY3clVSeWFtanBKMWdpUWVJdzNxSkFOc2tkQmRWUGk0d1FJMGtSUjVSQmxiLUl1YWpqLWNlSi1JTE1vTzVTZQ?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "FIU, 자금세탁방지 국제기준 대응…민생범죄 계좌동결 확대 뉴시스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
       "title": "FIU, 내년 특금법 개정 추진...스테이블코인 발행업자·변호사도 자금세탁방지 규율",
       "source": "뉴스핌",
       "source_url": "https://www.newspim.com",
@@ -1084,6 +1157,22 @@
         "자금세탁"
       ],
       "description": "FIU, 내년 특금법 개정 추진...스테이블코인 발행업자·변호사도 자금세탁방지 규율 뉴스핌",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
+      "title": "FIU, 자금세탁방지 국제기준 대응…민생범죄 계좌동결 확대",
+      "source": "뉴시스",
+      "source_url": "https://mobile.newsis.com",
+      "source_domain": "mobile.newsis.com",
+      "date": "Wed, 23 Dec 2026 06:00:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XYS16NnNqaFg0NEdhaVUzRlpscVRabWkzUTc2cFNacFRaNHdQOVdNNHcwYV93UnBGZGY3clVSeWFtanBKMWdpUWVJdzNxSkFOc2tkQmRWUGk0d1FJMGtSUjVSQmxiLUl1YWpqLWNlSi1JTE1vTzVTZdIBeEFVX3lxTE1XYS16NnNqaFg0NEdhaVUzRlpscVRabWkzUTc2cFNacFRaNHdQOVdNNHcwYV93UnBGZGY3clVSeWFtanBKMWdpUWVJdzNxSkFOc2tkQmRWUGk0d1FJMGtSUjVSQmxiLUl1YWpqLWNlSi1JTE1vTzVTZQ?oc=5",
+      "tags": [
+        "FIU·규제",
+        "자금세탁"
+      ],
+      "description": "FIU, 자금세탁방지 국제기준 대응…민생범죄 계좌동결 확대 뉴시스",
       "collection_method": "google_news_24h"
     },
     {
@@ -18973,139 +19062,25 @@
       ],
       "description": "제20회 자금세탁방지의날 기념사하는 이정현 검찰총장 직무대행 뉴스핌",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "제20회 자금세탁방지의날 기념사하는 이억원 금융위원장",
-      "source": "뉴스핌",
-      "source_url": "https://www.newspim.com",
-      "source_domain": "www.newspim.com",
-      "date": "Mon, 23 Nov 2026 02:19:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mbHlDOGtSSWlUSnFoN3BxZm93bkZhQ3JfNk9iUkx3ZFVuVjZIdVNwM0pDQi1FMk5seEh0UVVmWGF2Q0FycERJNzN4dVBOcWVJaEt2MUxVSWI1V2JN?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "제20회 자금세탁방지의날 기념사하는 이억원 금융위원장 뉴스핌",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "마약자금",
-      "title": "텔레그램서 회원 3000명 ‘마약유통 플랫폼’ 운영한 일당 검거···공소청 송치",
-      "source": "경향신문",
-      "source_url": "https://www.khan.co.kr",
-      "source_domain": "www.khan.co.kr",
-      "date": "Mon, 23 Nov 2026 02:15:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9vZ2thSk54cVU4MGxwVU9pd3owRkNpNGVIa1k0X2trQkZ4eHItMU45RlN1dXBMVTlVX2MxZ3AzYmlnZnB2OWVkRHMzSnlVenh3QXdUYUpzU1ZpaFkxN1pn0gFfQVVfeXFMT29na2FKTnhxVTgwbHBVT2l3ejBGQ2k0ZUhrWTRfa2tCRnh4ci0xTjlGU3V1cExVOVVfYzFncDNiaWdmcHY5ZWREczNKeVV6eHdBd1RhSnNTVmloWTE3Wmc?oc=5",
-      "tags": [
-        "마약"
-      ],
-      "description": "텔레그램서 회원 3000명 ‘마약유통 플랫폼’ 운영한 일당 검거···공소청 송치 경향신문",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "제20회 자금세탁방지의 날 기념식",
-      "source": "뉴스1",
-      "source_url": "https://www.news1.kr",
-      "source_domain": "www.news1.kr",
-      "date": "Mon, 23 Nov 2026 02:10:51 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mRWJwbkRRVlBGLXpGb2lfbnozdVFmV25LM0w1QWZ4N21xTFhraW5ndS1lbm43QmlYWjByY2RBWXJqcDB0bUhyM3VuVQ?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "제20회 자금세탁방지의 날 기념식 뉴스1",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "청와대 \"보이스피싱 피해액 58% 감소…흉악범, '가석방 없는 무기형' 검토\"",
-      "source": "뉴스핌",
-      "source_url": "https://www.newspim.com",
-      "source_domain": "www.newspim.com",
-      "date": "Mon, 23 Nov 2026 02:06:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE56Wmd2M2t2dmpDYUxubmJKYzlaZ0xHak5uQkxlYk95UHUxRklOM2ZqaGpKX2d0M0hHTV9abFJZT1ZmdjVXRDBOeEhaQVMzcjBzbWpfaFF5RzdCejJZ?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "청와대 \"보이스피싱 피해액 58% 감소…흉악범, '가석방 없는 무기형' 검토\" 뉴스핌",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "전북 9∼10월 보이스피싱 피해 13억원…지난해보다 78% 감소",
-      "source": "연합뉴스",
-      "source_url": "https://www.yna.co.kr",
-      "source_domain": "www.yna.co.kr",
-      "date": "Mon, 23 Nov 2026 02:03:38 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zWEhNdENoeW5VVEUxWll5MVEzMmwyb1JjV2R1cGxoQ3dpUHVuanNQRVlGY04zSmhjZVQtdjhKcHliUWhQbHhzb21XbUZ1VDhKX3ZuRFJkYjg4bW_SAWBBVV95cUxQSDZhRldXQkRpRXB3bU02cDVOUmxUTnBMelR2WWNSc2xmMS05bHJmVERvU1prZGtTdmhZV2VWakhpM2JFMHRLaldLdTlodTJSaFlSS2ZEVE1TbDR4LXhaUy0?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "전북 9∼10월 보이스피싱 피해 13억원…지난해보다 78% 감소 연합뉴스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "자금세탁방지의 날 기념사하는 이억원 금융위원장",
-      "source": "뉴시스",
-      "source_url": "https://mobile.newsis.com",
-      "source_domain": "mobile.newsis.com",
-      "date": "Mon, 23 Nov 2026 02:02:25 GMT",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CdGc5YkFzbWRPYVI5TUpiVTdRUTFTY3ZVMjU3ZjZzSEhPVDdfTzVPUV9QbG9RTnJRX0tzQkUyQkRCQnNEYzZfN3ZjQmhQaWZDMUVrUy1ZM0I1Y3lHWHhPNTAydXNMbmppakNuNEF0aEZCcTlBUmdoddIBeEFVX3lxTE1CdGc5YkFzbWRPYVI5TUpiVTdRUTFTY3ZVMjU3ZjZzSEhPVDdfTzVPUV9QbG9RTnJRX0tzQkUyQkRCQnNEYzZfN3ZjQmhQaWZDMUVrUy1ZM0I1Y3lHWHhPNTAydXNMbmppakNuNEF0aEZCcTlBUmdodQ?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "자금세탁방지의 날 기념사하는 이억원 금융위원장 뉴시스",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "케이뱅크·ABL생명, 자금세탁방지의날 대통령 표창",
-      "source": "이데일리",
-      "source_url": "https://www.edaily.co.kr",
-      "source_domain": "www.edaily.co.kr",
-      "date": "Mon, 23 Nov 2026 01:59:27 GMT",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUXMtVjJvWVRDM28yczB4c2FOeFJPRTViWUUyLU82cU5ZQ1pEaWw2UU5aVzlVODlrWlhsN0I5MnZFU1lHSkVFbXZvS1luV2dVR2FFU2FXQi10YVRyYlNrcEZSWWFQVzIwRzAtZEltM3dFNlhUSW42ZThjTm8wbkFoVg?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "케이뱅크·ABL생명, 자금세탁방지의날 대통령 표창 이데일리",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
     {
       "region": "공식자료",
-      "query": "금융위/FIU",
-      "official_source": "금융위원회",
+      "query": "자금세탁",
+      "official_source": "금융감독원",
       "official_sources": [
-        "금융위원회"
+        "금융감독원"
       ],
-      "title": "“세계적 수준의 자금세탁방지 체계를 구축하고, 민생침해범죄에 대한 대응 역량을 강화해 나가겠습니다“",
-      "source": "금융위원회",
+      "title": "세계적 수준의 자금세탁방지 체계를 구축하고, 민생침해범죄에 대한 대응 역량을 강화해 나가겠습니다",
+      "source": "금융감독원",
       "date": "2026-12-23T00:00:00+09:00",
-      "link": "https://www.fsc.go.kr/no010101/88458?srchCtgry=&curPage=1&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250632&menuNo=200218&searchCnd=1&searchWrd=%EC%9E%90%EA%B8%88%EC%84%B8%ED%83%81&pageIndex=1",
       "tags": [
-        "가상자산",
-        "사기",
-        "마약",
-        "도박",
         "FIU·규제",
-        "제재·테러자금",
         "자금세탁"
       ],
-      "collection_method": "direct_fsc_board"
+      "collection_method": "verified_fss_board"
     },
     {
       "region": "공식자료",
@@ -19125,44 +19100,36 @@
     },
     {
       "region": "공식자료",
-      "query": "금융위/FIU",
-      "official_source": "금융위원회",
+      "query": "자금세탁",
+      "official_source": "금융감독원",
       "official_sources": [
-        "금융위원회"
+        "금융감독원"
       ],
-      "title": "’27년에는 “자금세탁방지 위험기반감독(RBS) 체계”를 더욱 강화합니다.",
-      "source": "금융위원회",
+      "title": "'27년에는 \"자금세탁방지 위험기반감독(RBS) 체계\"를 더욱 강화합니다.",
+      "source": "금융감독원",
       "date": "2026-12-15T00:00:00+09:00",
-      "link": "https://www.fsc.go.kr/no010101/88370?srchCtgry=&curPage=2&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250512&menuNo=200218&searchCnd=1&searchWrd=%EC%9E%90%EA%B8%88%EC%84%B8%ED%83%81&pageIndex=1",
       "tags": [
-        "가상자산",
-        "사기",
-        "도박",
         "FIU·규제",
-        "제재·테러자금",
         "자금세탁"
       ],
-      "collection_method": "direct_fsc_board"
+      "collection_method": "verified_fss_board"
     },
     {
       "region": "공식자료",
-      "query": "금융위/FIU",
-      "official_source": "금융위원회",
+      "query": "가상자산",
+      "official_source": "금융감독원",
       "official_sources": [
-        "금융위원회"
+        "금융감독원"
       ],
       "title": "가상자산사업자 변경신고 심사결과 및 유의사항 안내",
-      "source": "금융위원회",
-      "date": "2026-12-14T00:00:00+09:00",
-      "link": "https://www.fsc.go.kr/no010101/88365?srchCtgry=&curPage=3&srchKey=&srchText=&srchBeginDt=&srchEndDt=",
+      "source": "금융감독원",
+      "date": "2026-12-13T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=250480&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
       "tags": [
-        "가상자산",
-        "사기",
-        "FIU·규제",
-        "제재·테러자금",
-        "자금세탁"
+        "가상자산"
       ],
-      "collection_method": "direct_fsc_board"
+      "collection_method": "verified_fss_board"
     },
     {
       "region": "공식자료",
@@ -19254,22 +19221,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
-      "source": "금융감독원",
-      "date": "2026-11-24T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "불법사금융",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19281,6 +19232,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249960&menuNo=200218&searchCnd=1&searchWrd=%EB%B6%88%EB%B2%95%EC%82%AC%EA%B8%88%EC%9C%B5&pageIndex=1",
       "tags": [
         "불법사금융"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
+      "source": "금융감독원",
+      "date": "2026-11-24T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
