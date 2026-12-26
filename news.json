@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T14:40:56.014575+00:00",
+  "updated_at": "2026-12-26T19:16:27.359683+00:00",
   "retention_days": 90,
   "feed_status": [
     {
@@ -9,9 +9,8 @@
     },
     {
       "feed": "범죄수익",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 2
     },
     {
       "feed": "FIU·STR",
@@ -21,7 +20,7 @@
     {
       "feed": "가상자산 AML",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "feed": "지갑·해외거래소",
@@ -36,7 +35,7 @@
     {
       "feed": "보이스피싱",
       "ok": true,
-      "count": 1
+      "count": 4
     },
     {
       "feed": "불법사금융",
@@ -104,7 +103,7 @@
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 7,
+      "count": 6,
       "window_days": 3
     },
     {
@@ -115,9 +114,9 @@
     },
     {
       "feed": "실무:불법외환·관세",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 6,
+      "window_days": 3
     },
     {
       "feed": "실무:신종수법·취약점",
@@ -199,9 +198,9 @@
     },
     {
       "feed": "실무:외화·상품권 우회",
-      "ok": false,
-      "count": 0,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "count": 1,
+      "window_days": 3
     },
     {
       "feed": "출처집중:asiae.co.kr",
@@ -268,7 +267,7 @@
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 26,
+      "count": 27,
       "method": "body_relevance"
     },
     {
@@ -416,7 +415,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:가상자산:p1",
+      "feed": "금융감독원:불법사금융:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -428,7 +427,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불법사금융:p1",
+      "feed": "금융감독원:가상자산:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -446,13 +451,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:대포통장:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:외국환:p1",
+      "feed": "금융감독원:불공정거래:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -464,7 +463,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불공정거래:p1",
+      "feed": "금융감독원:외국환:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -501,17 +500,62 @@
   "items": [
     {
       "region": "국내",
+      "query": "보이스피싱",
+      "title": "이현이 “검사 남동생이 돈 빌려달라고 하면? 보이스피싱 의심부터‥” (동치미)",
+      "source": "뉴스엔",
+      "source_url": "https://m.newsen.com",
+      "source_domain": "m.newsen.com",
+      "date": "Sat, 26 Dec 2026 14:52:09 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lclNPTjcwbmtzbjFQQmpYbDdMMllCM2JTVlp5TjFCYnQ3Z3lDU1hEOEVnUHl2TDJWOEFuNlIwcjFZUXE4LUJmNVZCVndVSTlmSW1iUDFQOHpKbUJ2OVlQS0MxS1Z5NXVF?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "이현이 “검사 남동생이 돈 빌려달라고 하면? 보이스피싱 의심부터‥” (동치미) 뉴스엔",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
       "query": "가상자산 AML",
       "title": "韓대학·기업 해킹 후 가상자산 뜯어낸 우크라인 송환",
       "source": "캐나다 한국일보",
-      "source_url": "http://www.koreatimes.net",
+      "source_url": "https://www.koreatimes.net",
       "source_domain": "www.koreatimes.net",
       "date": "Sat, 26 Dec 2026 12:45:07 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBicmhnbDdLMlJqMHpwWnB1TXlVYXFzcjM1V21JNDJ1VUpRSFpjUkRYWDgwaG1VQm85b2NsU1N4cVhCZ1ZfYnhES1FTVWlvcTlHNzJIRmxoX2F6UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERW5Nb2twcUc0NVJoaWNtaWRjaG0yZ0N3VDFhWVpscTZqSXFBYUJaamloQ25Ma0ozMTNKM1dIT1FfdUNod1J4RmtEeTdqMXVGcko0RFJxdHc4eFk?oc=5",
       "tags": [
         "가상자산"
       ],
       "description": "韓대학·기업 해킹 후 가상자산 뜯어낸 우크라인 송환 캐나다 한국일보",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "철거하고 또 철거해도…중국·미얀마·태국, 보이스피싱 용의자 478명 체포",
+      "source": "KBS 뉴스",
+      "source_url": "https://news.kbs.co.kr",
+      "source_domain": "news.kbs.co.kr",
+      "date": "Sat, 26 Dec 2026 12:18:00 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lMUx5eUpWNGo5Um1HTnBWYmJoRWdGS3B4bXNOem5qeVNQcVR6MkhCck9rNjMwd2hpeUJ3LW8zSkNaMkZRelZnOUpXa2p1TGtrUExsQ3A1UmZaOF9aX3BlSVFTZ1NZUQ?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "철거하고 또 철거해도…중국·미얀마·태국, 보이스피싱 용의자 478명 체포 KBS 뉴스",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "보이스피싱",
+      "title": "보이스피싱 수거책 1심 실형, 양형기준 바로잡아 집행유예",
+      "source": "로톡",
+      "source_url": "https://www.lawtalk.co.kr",
+      "source_domain": "www.lawtalk.co.kr",
+      "date": "Sat, 26 Dec 2026 08:06:14 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Vkgtb25fVUYwb1ZETE1VamxBaFFKWkFMUjdJRWJsWmRyelE2emRxa21jOE1abnhKNlRpcTd5QUMyUjVQeUd1Zzktck9OVzA?oc=5",
+      "tags": [
+        "사기"
+      ],
+      "description": "보이스피싱 수거책 1심 실형, 양형기준 바로잡아 집행유예 로톡",
       "collection_method": "google_news_24h"
     },
     {
@@ -598,7 +642,7 @@
       "source_url": "https://news.kbs.co.kr",
       "source_domain": "news.kbs.co.kr",
       "date": "Fri, 25 Dec 2026 12:13:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12RmxiZ3FTX3BTdlphQ0UxalNTeGg0VGk5YmxtM2tOYnNIay15Xy0wM09aZWNGREVwM3FBamI1Xzkya2RkWVdrQnc4NURfQ0RJRm1qXzk4azRZV1k?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5nTE92dS1wWEI1b1VoSDJJbGVCOGlZbVVBRmRVLWtxTlktdFdra1VubzAyTmxpeGJQZHlFcVMzZk9iQURqcFhCdVRwVVpSV3JIZW9HNEZqOW5yZlUteTFRcmlkTE9kQQ?oc=5",
       "tags": [
         "가상자산"
       ],
@@ -4257,21 +4301,6 @@
         "자금세탁"
       ],
       "description": "미 법무부, 캐시앱 자금세탁 논란에 블록 1조3천억 원 제재 재경일보",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "보이스피싱",
-      "title": "보이스피싱 수거책 1심 실형, 양형기준 바로잡아 집행유예",
-      "source": "로톡",
-      "source_url": "https://www.lawtalk.co.kr",
-      "source_domain": "www.lawtalk.co.kr",
-      "date": "Sat, 19 Dec 2026 08:28:12 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4Vkgtb25fVUYwb1ZETE1VamxBaFFKWkFMUjdJRWJsWmRyelE2emRxa21jOE1abnhKNlRpcTd5QUMyUjVQeUd1Zzktck9OVzA?oc=5",
-      "tags": [
-        "사기"
-      ],
-      "description": "보이스피싱 수거책 1심 실형, 양형기준 바로잡아 집행유예 로톡",
       "collection_method": "google_news_24h"
     },
     {
@@ -19035,37 +19064,6 @@
       ],
       "description": "케이뱅크, AI로 금융범죄 대응 고도화..자금세탁방지 대통령 표창 한국정경신문",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "FIU·STR",
-      "title": "FIU, 가상자산 트래블룰 기준금액 폐지 추진…해외사업자·개인지갑 관리 강화",
-      "source": "블루밍비트",
-      "source_url": "https://bloomingbit.io",
-      "source_domain": "bloomingbit.io",
-      "date": "Mon, 23 Nov 2026 06:34:45 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xMVc4ZGYyYjFsWldvZEdWXzhoM2FFMTBhWnd6WEt3c3hLVnlwYTVwb0RfMmN1N3lEa1JZd3ZSOTB5U2QyaFVFZzU4eUpVOFBQ?oc=5",
-      "tags": [
-        "가상자산",
-        "FIU·규제"
-      ],
-      "description": "FIU, 가상자산 트래블룰 기준금액 폐지 추진…해외사업자·개인지갑 관리 강화 블루밍비트",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "신진창 금융위 부위원장 고위험 자금세탁 감독역량 집중",
-      "source": "SBS Biz",
-      "source_url": "https://biz.sbs.co.kr",
-      "source_domain": "biz.sbs.co.kr",
-      "date": "Mon, 23 Nov 2026 06:34:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MLWRNS0Q4MEY4dVF5VEhRT2ZNMkxrRHJQc0lGX1NYYV9xNWVwYzg0QlZTSU5pU3MybXpVUlNBMXdrZGUzMmpfWVZ4QnhKT1h1ZkNv0gFYQVVfeXFMUHdLXzZselNkMFBYZDc3X1pEbVB6bndlNndLc0VrTEM5cGxIdHdwUnhORURqbEktRS1hZE0yY3VrZk9abTF2TjlsUUJ2akxnOFVGMFRjUWdROA?oc=5",
-      "tags": [
-        "자금세탁"
-      ],
-      "description": "신진창 금융위 부위원장 고위험 자금세탁 감독역량 집중 SBS Biz",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
@@ -19238,22 +19236,6 @@
     },
     {
       "region": "공식자료",
-      "query": "가상자산",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
-      "source": "금융감독원",
-      "date": "2026-11-24T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
-      "tags": [
-        "가상자산"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "불법사금융",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19265,6 +19247,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249960&menuNo=200218&searchCnd=1&searchWrd=%EB%B6%88%EB%B2%95%EC%82%AC%EA%B8%88%EC%9C%B5&pageIndex=1",
       "tags": [
         "불법사금융"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "가상자산",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "개정 특금법에 따른 기존 가상자산사업자 신고접수 결과 및 향후 심사절차 안내",
+      "source": "금융감독원",
+      "date": "2026-11-24T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249958&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
+      "tags": [
+        "가상자산"
       ],
       "collection_method": "verified_fss_board"
     },
@@ -19342,22 +19340,6 @@
     },
     {
       "region": "공식자료",
-      "query": "보이스피싱",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "누가 내 신분증과 위임장을 들고 주민센터에 왔다고요 100% 보이스피싱 사기입니다",
-      "source": "금융감독원",
-      "date": "2026-11-12T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
-      "tags": [
-        "사기"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "가상자산",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19369,6 +19351,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
       "tags": [
         "가상자산"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "보이스피싱",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "누가 내 신분증과 위임장을 들고 주민센터에 왔다고요 100% 보이스피싱 사기입니다",
+      "source": "금융감독원",
+      "date": "2026-11-12T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
+      "tags": [
+        "사기"
       ],
       "collection_method": "verified_fss_board"
     },
