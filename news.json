@@ -1,16 +1,17 @@
 {
-  "updated_at": "2026-12-26T07:44:25.059200+00:00",
+  "updated_at": "2026-12-26T14:40:56.014575+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 2
+      "count": 0
     },
     {
       "feed": "범죄수익",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "FIU·STR",
@@ -85,25 +86,25 @@
     {
       "feed": "실무:AML 운영·시스템",
       "ok": true,
-      "count": 13,
+      "count": 8,
       "window_days": 3
     },
     {
       "feed": "실무:정보공유·자금차단",
       "ok": true,
-      "count": 6,
+      "count": 4,
       "window_days": 3
     },
     {
       "feed": "실무:AML 제도변화",
       "ok": true,
-      "count": 13,
+      "count": 8,
       "window_days": 3
     },
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 12,
+      "count": 7,
       "window_days": 3
     },
     {
@@ -114,20 +115,20 @@
     },
     {
       "feed": "실무:불법외환·관세",
-      "ok": true,
-      "count": 5,
-      "window_days": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "실무:신종수법·취약점",
       "ok": true,
-      "count": 5,
+      "count": 3,
       "window_days": 3
     },
     {
       "feed": "실무:명의도용·차단",
       "ok": true,
-      "count": 2,
+      "count": 1,
       "window_days": 3
     },
     {
@@ -139,13 +140,13 @@
     {
       "feed": "실무:FIU·STR 정보공유",
       "ok": true,
-      "count": 11,
+      "count": 6,
       "window_days": 3
     },
     {
       "feed": "실무:상품권·DEX 현금화",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "window_days": 3
     },
     {
@@ -198,9 +199,9 @@
     },
     {
       "feed": "실무:외화·상품권 우회",
-      "ok": true,
-      "count": 3,
-      "window_days": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "출처집중:asiae.co.kr",
@@ -267,7 +268,7 @@
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 25,
+      "count": 26,
       "method": "body_relevance"
     },
     {
@@ -421,7 +422,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:자금세탁:p1",
+      "feed": "금융감독원:보이스피싱:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -433,13 +434,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:보이스피싱:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:대포통장:p1",
+      "feed": "금융감독원:자금세탁:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -451,7 +446,7 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불공정거래:p1",
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -464,6 +459,12 @@
     },
     {
       "feed": "금융감독원:시세조종:p1",
+      "ok": true,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:불공정거래:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -498,6 +499,21 @@
   "count": 1200,
   "official_count": 29,
   "items": [
+    {
+      "region": "국내",
+      "query": "가상자산 AML",
+      "title": "韓대학·기업 해킹 후 가상자산 뜯어낸 우크라인 송환",
+      "source": "캐나다 한국일보",
+      "source_url": "http://www.koreatimes.net",
+      "source_domain": "www.koreatimes.net",
+      "date": "Sat, 26 Dec 2026 12:45:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBicmhnbDdLMlJqMHpwWnB1TXlVYXFzcjM1V21JNDJ1VUpRSFpjUkRYWDgwaG1VQm85b2NsU1N4cVhCZ1ZfYnhES1FTVWlvcTlHNzJIRmxoX2F6UQ?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "韓대학·기업 해킹 후 가상자산 뜯어낸 우크라인 송환 캐나다 한국일보",
+      "collection_method": "google_news_24h"
+    },
     {
       "region": "국내",
       "query": "보이스피싱",
@@ -19049,22 +19065,6 @@
         "자금세탁"
       ],
       "description": "신진창 금융위 부위원장 고위험 자금세탁 감독역량 집중 SBS Biz",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "의심거래보고 100배↑…자금세탁방지에 첨병",
-      "source": "서울경제",
-      "source_url": "https://www.sedaily.com",
-      "source_domain": "www.sedaily.com",
-      "date": "Mon, 23 Nov 2026 06:25:37 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4cGQzM0RTYmpKWm9ZUS1UdzlDREdvRDVIT080VFd2c1JVN2lhUEJPQ1RQano2Z0VNRDVZMVFLUHJrRndOa0VEdnVLT21BSk9hR3fSAVNBVV95cUxQTDZ4RVoxMUFyM1h1MHRMSXlnWHE1Y3hqVy1Xa3VnclAxT2ZLVG1WakhUa3o1and4NkZRRjJtSTJ3d21PaWUxLXJqY1p4R21fWkhMbw?oc=5",
-      "tags": [
-        "FIU·규제",
-        "자금세탁"
-      ],
-      "description": "의심거래보고 100배↑…자금세탁방지에 첨병 서울경제",
       "collection_method": "google_news_24h"
     }
   ],
