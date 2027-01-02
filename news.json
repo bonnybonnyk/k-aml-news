@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-02T12:34:25.136098+00:00",
+  "updated_at": "2027-01-02T18:51:19.538610+00:00",
   "retention_days": 90,
   "feed_status": [
     {
       "feed": "자금세탁",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "feed": "범죄수익",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "feed": "FIU·STR",
@@ -20,12 +20,13 @@
     {
       "feed": "가상자산 AML",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "feed": "지갑·해외거래소",
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "트래블룰",
@@ -34,8 +35,9 @@
     },
     {
       "feed": "보이스피싱",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "불법사금융",
@@ -84,9 +86,9 @@
     },
     {
       "feed": "실무:AML 운영·시스템",
-      "ok": true,
-      "count": 1,
-      "window_days": 3
+      "ok": false,
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     {
       "feed": "실무:정보공유·자금차단",
@@ -103,7 +105,7 @@
     {
       "feed": "실무:가상자산 AML 실무",
       "ok": true,
-      "count": 4,
+      "count": 3,
       "window_days": 3
     },
     {
@@ -181,7 +183,7 @@
     {
       "feed": "실무:PG·결제대행 AML",
       "ok": true,
-      "count": 0,
+      "count": 1,
       "window_days": 3
     },
     {
@@ -267,7 +269,7 @@
     {
       "feed": "금융위/FIU:본문검증",
       "ok": true,
-      "count": 29,
+      "count": 28,
       "method": "body_relevance"
     },
     {
@@ -415,31 +417,13 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:보이스피싱:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
       "feed": "금융감독원:가상자산:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:AML:p1",
-      "ok": true,
-      "count": 4,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:자금세탁:p1",
-      "ok": true,
-      "count": 10,
-      "method": "official_board"
-    },
-    {
-      "feed": "금융감독원:대포통장:p1",
+      "feed": "금융감독원:보이스피싱:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
@@ -451,15 +435,27 @@
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:불공정거래:p1",
+      "feed": "금융감독원:대포통장:p1",
       "ok": true,
       "count": 10,
       "method": "official_board"
     },
     {
-      "feed": "금융감독원:범죄수익:p1",
+      "feed": "금융감독원:자금세탁:p1",
       "ok": true,
-      "count": 0,
+      "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:AML:p1",
+      "ok": true,
+      "count": 4,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:불공정거래:p1",
+      "ok": true,
+      "count": 10,
       "method": "official_board"
     },
     {
@@ -478,6 +474,12 @@
       "feed": "금융감독원:외국환:p1",
       "ok": true,
       "count": 10,
+      "method": "official_board"
+    },
+    {
+      "feed": "금융감독원:범죄수익:p1",
+      "ok": true,
+      "count": 0,
       "method": "official_board"
     },
     {
@@ -511,6 +513,21 @@
         "횡령·배임"
       ],
       "description": "빗썸, 전·현직 대표 11억원 배임 혐의 기소…대여업 수사 토큰포스트",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "가상자산 AML",
+      "title": "한국정보보호산업협회(KISIA)는 지난달 30일 국회의원회관에서 '아세안 가상자산 탈취 대응 역량강화 사업'의 일환으로 국회 간담회를 개최하고, 한국과 아세안 국가 간 가상자산 범죄 대응을 위한 정책 교류 및 국제공조 방안을 논의했다고 밝혔다. (사진=KISIA)",
+      "source": "전자신문",
+      "source_url": "https://www.etnews.com",
+      "source_domain": "www.etnews.com",
+      "date": "Sat, 02 Jan 2027 04:06:52 GMT",
+      "link": "https://news.google.com/rss/articles/CBMipA9BVV95cUxQZUdDNEtWMUlTcjVxS0FILUJZa0JXVm9VRVZ6c1Fod0plQmR2TmJlcVFLTmJoc0k3cnc5akdxaDVlMFRFOTFrOWZtX2twTUhId1FHMFVvZkF5dFdPNENMaG42LVFJTnVkUU9KRVliSDJSX3YyUjh5NlZaTmdvZG9QLVFVT1B1azJwdEtyaDM2bjIxbGZPZGp3b29pdmlTVnVBbmt6MUhtNnJuaS10cWdnLVNYeHVfVDlRT0Vmc2ZDWXNGalhlRjREUzRiOUJKdElDWS1UeC1iTnZzN0dSaFBFZ0Z5SGQtY1d2NUcteVJvNGtESDZFX3ZUWGczaDAtZ3EydUNlVDdYaTVCZFo3UmRJX1ZKaHoxYlo2LUZ0aWVJQTluNkhFQ2hNdUFJOUtMdUtsdjZ6QnlDRG9zSHhYR2NyZ2otZXFPRjBBb2E0ZUkzUVJTRUdCY25JU1lqa3ZZMkNLZ3pzR0V4NUtoUUY0LXc3WHNGQ1hRRVo5dnE3LTh3Njg0MUxXMzhvSmtobE03MkR1aW9vYTJldG5BWTkzUk5Wa2VRRVBHeHRqa3dqbHd6NTNsVnVYeVhiRnRQMExGT3dmQXVSaU1FTW5uU0Myb1hPNXJWcHlnSVp3M0dxcS1XeTNDZHlCSXRzcmM3LXRvQzN1cUphNTl5bnZVb05UUmc2aW5lYUFzZlAwd2ppcS1TbUVNU2xVcXdmR3ZHdTVxWGUwblJWVE9ySVQyMVZJaHBiWk9sOHJwMzJvY1EwMW9EZHZvLVJRc1BPamRjWHdqTzJjWXlWUzFadGVvZUdfcXpmMy1Ka3drTEpkSjloYVptVzF0Y3ZZYlRRbXJ6TWItTHZKRE1UT0ZNQjFBQktmcDdsTFZ5SXlHRHR0c0RwNHh0TGlISU1sUUNHeVoteGY5cVJ0d096Q0ZBSlQweWh4U0pzM0FoYldpdUNSYWl6MFl4OTVXNUMtek81Zm80WDBqLVdISVBGMzRxUGxtVmxOQlFydVp4X0VoeGRmdmlvMm9yMV9wMl9qRFdNRWdHVWgwX0JTSEVlMlNDc2pyb0dUaWlFOTA5RW9QbUR4Z1RPMDhqbkV3VjlPbjBhRDg4V2RJRU51SVFpWHpxUzk4MTJOSW1CT1gzM3pIX2FYZmd2V09SQmpzZWxhY19yWmoxQ20yX3otNkkybU10ODViZFJTSUZnQUVCU05OQ1dzZTFKc0s1U2NhbXBSSHB2bGU5ZW5lRDRBUXFRSWdtOGdsUC04RXpRRnVQS2x0QkJ2V0oxTGJwQWpOVlotN3B2S09HWWhpQ1d2bDVVel9DQ3dBY001VG5zNWd1eW1fZGItblVJVUsyVmRaekpqX0NOMmRHZTB6QjRWODZJSlFYV1RoWWVXRWpjUW16S2Y1dkw0X3VtUFJHQ3hnYVJ3RF9ydUhlN2hrNThsTmxyZUVvNzB0NkdBQnpXcGp0YmlSaURrNkhZb3RCREtmZTUwWGF0cGJDNzZ5aHduMWJKeXBIYW9MSmplSUhMaE1sVm93RHlBWlF5T1dUQlBBWGp1bTA1S3ZfeWoyQWJFUG1jV242TDlZSnVjMXdiaU9pMDV0bnhXS2tKaHZUcnN2QlAzVy1XRDNpTG4yR1hqYUlYSjl2Q0h5MzFLVW10U0pFUU55VXB2aU9GR01VbUc3XzdzQVBFU0hEb3YwbFctRUJSRDVUdEt2WFBZZkkzUWVhcUJ4SEc1RWlndXdJR1BXZFRCOGE3cFI4YlNNRWJ5MU5KRXI3RnFPQmlXcEFBMGpaRm1RWTZLVjVTWlUtYzAtdEM3M2VHY0V4SUJ1Z0l6ODV2d1VEVEd1WFBOZzhrek5GeTFwVnVxaVZ2V1BBdENwSUlxaExZbU5lMDVEQ0hCRG9SbWp5ZHRwODhyYkZ4SDNMN2cxSTc2VTdKeTdVSFJjWEV1c0hJZm9XZ25lNUhvQ3JWQzlMTEIyczdtSkdfOWxoT2RPSFMxRy1mZmhlOXVmaTlZbVpTM0xxMHJKMXdKdWNPbTJid2hjZU9FbGp6cHNlWktuX3lSekotUEZ3UnBPOXBmZFJkaW0wRnZIZlhvQVJrdHFvVzhfMURldGpkanV0QWxNbC1iQmtCZjBrc1pWdFpxZTc0UGVkR1FSakE4TUIwLVpSWkw2d2NEMXkyWjRSbG43Tk11ck51WVVGUFV1RXJPUjlXQWV5bzRaa3lzUjkxbmdjMEdYRlNlT3ZIUlhqc1R0dC1ubWJoQ2xaYlZZckNvNDZkNXZUTEtlXzZLeXRxUFFJR0s0S1UwaTJrd1hLaEJsV3VFREM3TFF0OFZycER5Q05RUko4X2UyUEVBS21obzJvVy1TM2NoQkpWSVQ5RUlScDM0cDlEZkNMb2gyRjQtdHBaSXdYaG90Z3M5M2ZmYkpERVJjaG1TeWd6VVVIOHJkemZzd2lpd1JxSnpzMzJsUmNZREQ2RDdFbWp1RVhONGxUUHczdHBvZFhkeUJlOXdHcUtXQ2tUQTJVWWg2TmlxUjNxT2FrWnNnRk9PeTI3YUwxUE4tSjBpS2llZTBpanYwNHpobXpmdkxPd3JmQWN4U3ZlTzBFTW1NN0drTWdBOU9fNTEwT0lEQXQwZzN4ai0?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "한국정보보호산업협회(KISIA)는 지난달 30일 국회의원회관에서 '아세안 가상자산 탈취 대응 역량강화 사업'의 일환으로 국회 간담회를 개최하고, 한국과 아세안 국가 간 가상자산 범죄 대응을 위한 정책 교류 및 국제공조 방안을 논의했다고 밝혔다. (사진=KISIA) 전자신문",
       "collection_method": "google_news_24h"
     },
     {
@@ -868,6 +885,21 @@
     {
       "region": "국내",
       "query": "자금세탁",
+      "title": "캄보디아서 北 국적 25세 남성 구금…비트코인 12억달러 세탁 혐의",
+      "source": "시애틀N",
+      "source_url": "https://www.seattlen.com",
+      "source_domain": "www.seattlen.com",
+      "date": "Thu, 31 Dec 2026 09:03:46 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1yak83UHlmRnZSY0lJRHozTDFjSHRmYnFSX0FPU0k4UHdLMzhxZkluQkNOSXpxNUowNFFMUHZQSFhHSlc0dGdGSF8zdw?oc=5",
+      "tags": [
+        "가상자산"
+      ],
+      "description": "캄보디아서 北 국적 25세 남성 구금…비트코인 12억달러 세탁 혐의 시애틀N",
+      "collection_method": "google_news_24h"
+    },
+    {
+      "region": "국내",
+      "query": "자금세탁",
       "title": "피싱사기 조직 범죄수익 은닉…'자금세탁책' 베트남인 실형",
       "source": "노컷뉴스",
       "source_url": "https://www.nocutnews.co.kr",
@@ -885,15 +917,15 @@
       "region": "국내",
       "query": "FIU·STR",
       "title": "소액결제미납정책과 상품권현금화 수수료, 거래 전 확인해야 할 사항 — 굿딜핀 기준",
-      "source": "얼리어답터뉴스",
-      "source_url": "https://www.eanews.kr",
-      "source_domain": "www.eanews.kr",
-      "date": "Thu, 31 Dec 2026 07:53:06 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1yc3EyR2JaanRvc1d6dUx1bDdCNDdldWxpelRNSi16TXZTQUExV2pESWdNajhHUzJiS251azQ1M3VPeWpGZ284ZnZn?oc=5",
+      "source": "한국공공정책신문",
+      "source_url": "https://knpp.co.kr",
+      "source_domain": "knpp.co.kr",
+      "date": "Thu, 31 Dec 2026 07:53:07 GMT",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFekZ0R1FKdWVUbEVmMkpUVFVqcWRyMDROZmxDXzNicTk2dmpwZlA3Y2Y0dDdGbkNrQ2I2TEI3NHhnckp6?oc=5",
       "tags": [
         "AML"
       ],
-      "description": "소액결제미납정책과 상품권현금화 수수료, 거래 전 확인해야 할 사항 — 굿딜핀 기준 얼리어답터뉴스",
+      "description": "소액결제미납정책과 상품권현금화 수수료, 거래 전 확인해야 할 사항 — 굿딜핀 기준 한국공공정책신문",
       "collection_method": "google_news_24h"
     },
     {
@@ -971,21 +1003,6 @@
         "자금세탁"
       ],
       "description": "’돈세탁’ 파나마 전 대통령, 다른 사건서 또 징역 10년형 연합뉴스TV",
-      "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "자금세탁",
-      "title": "캄보디아서 北 국적 25세 남성 구금…비트코인 12억달러 세탁 혐의",
-      "source": "뉴스1",
-      "source_url": "https://www.news1.kr",
-      "source_domain": "www.news1.kr",
-      "date": "Thu, 31 Dec 2026 06:03:57 GMT",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xVTlnVGtmZjF1VFhDeE9QZkRMRHcyTzVmT2p0cGxwRHhIdGVyTEVrQVVqS3JMUTdXUUU3Zk0tNWpNYTVVOFZHYTBpclhRZ1BwQnhFS2NpYkpGTldHc3c?oc=5",
-      "tags": [
-        "가상자산"
-      ],
-      "description": "캄보디아서 北 국적 25세 남성 구금…비트코인 12억달러 세탁 혐의 뉴스1",
       "collection_method": "google_news_24h"
     },
     {
@@ -19070,22 +19087,6 @@
       ],
       "description": "과기정통부, 적극행정 대상…AI로 보이스피싱 탐지 뉴스1",
       "collection_method": "google_news_24h"
-    },
-    {
-      "region": "국내",
-      "query": "FIU·STR",
-      "title": "전세사기 의심거래 88건 적발...무자본·갭투기 다량 매집부터 분양업체형 사기 의심",
-      "source": "데일리경제",
-      "source_url": "https://www.kdpress.co.kr",
-      "source_domain": "www.kdpress.co.kr",
-      "date": "Thu, 26 Nov 2026 08:20:00 GMT",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwV1NPS0VXczZBdHlMTXgzZDZCWlFZSXFDQlRwUDN2aC00MkRDS21MM0QxbWFQeUNtSVhxOGZFSnBGZEh2VjJQOGx5Sm1GeDVkYXZtbUNENUtfV2NROXlZY2dzNXFKWnRNOVFuSg?oc=5",
-      "tags": [
-        "사기",
-        "FIU·규제"
-      ],
-      "description": "전세사기 의심거래 88건 적발...무자본·갭투기 다량 매집부터 분양업체형 사기 의심 데일리경제",
-      "collection_method": "google_news_24h"
     }
   ],
   "official_items": [
@@ -19410,22 +19411,6 @@
     },
     {
       "region": "공식자료",
-      "query": "보이스피싱",
-      "official_source": "금융감독원",
-      "official_sources": [
-        "금융감독원"
-      ],
-      "title": "누가 내 신분증과 위임장을 들고 주민센터에 왔다고요 100% 보이스피싱 사기입니다",
-      "source": "금융감독원",
-      "date": "2026-11-12T00:00:00+09:00",
-      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
-      "tags": [
-        "사기"
-      ],
-      "collection_method": "verified_fss_board"
-    },
-    {
-      "region": "공식자료",
       "query": "가상자산",
       "official_source": "금융감독원",
       "official_sources": [
@@ -19437,6 +19422,22 @@
       "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249825&menuNo=200218&searchCnd=1&searchWrd=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0&pageIndex=1",
       "tags": [
         "가상자산"
+      ],
+      "collection_method": "verified_fss_board"
+    },
+    {
+      "region": "공식자료",
+      "query": "보이스피싱",
+      "official_source": "금융감독원",
+      "official_sources": [
+        "금융감독원"
+      ],
+      "title": "누가 내 신분증과 위임장을 들고 주민센터에 왔다고요 100% 보이스피싱 사기입니다",
+      "source": "금융감독원",
+      "date": "2026-11-12T00:00:00+09:00",
+      "link": "https://www.fss.or.kr/fss/bbs/B0000188/view.do?nttId=249820&menuNo=200218&searchCnd=1&searchWrd=%EB%B3%B4%EC%9D%B4%EC%8A%A4%ED%94%BC%EC%8B%B1&pageIndex=1",
+      "tags": [
+        "사기"
       ],
       "collection_method": "verified_fss_board"
     },
